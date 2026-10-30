@@ -1,0 +1,295 @@
+"""
+pali-study — generate an interlinear study page for one sutta.
+
+    pali-study MN118            # writes <vault>/study/MN 118 Study.md
+    pali-study "SN 56.11" --stdout
+
+For each Pāli line of the sutta's mūla file (bold Pāli followed by Sujato's italic
+English), every word is looked up in the Digital Pāḷi Dictionary (DPD):
+
+  * inflected form → grammatical analyses (DPD `lookup.grammar`)
+  * headword → part of speech and meaning (DPD `dpd_headwords`)
+  * unknown as a whole → DPD's sandhi/compound deconstructor, and each part looked up
+
+Words listed in <vault>/study/Known Words.md are left unannotated, so the
+scaffolding thins as vocabulary grows. Output is deterministic: the same sutta,
+DPD release and known-words list give the same page.
+
+v0 (Galena, 2026-10-29): Phase 2 pulled forward at Roy's request. The sandhi pilot
+(Phase 1) will replace the first-split-wins rule below with a scored splitter.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import sqlite3
+import sys
+from dataclasses import dataclass, field
+from datetime import date
+from pathlib import Path
+
+VERSION = "study-v0"
+
+DEFAULT_VAULT = (
+    Path.home() / "Library" / "Mobile Documents" / "iCloud~md~obsidian" / "Documents" / "Tipitaka"
+)
+DEFAULT_DPD = Path.home() / ".local" / "share" / "pali-nlp" / "dpd" / "current" / "dpd.db"
+
+PALI_LINE = re.compile(r"^\*\*(.+?)\*\*\s*$")
+ENGLISH_LINE = re.compile(r"^\*(.+?)\*\s*$")
+SECTION = re.compile(r"^##\s+(.+)$")
+WORD = re.compile(r"[^\W\d_]+(?:[’'][^\W\d_]+)?")
+
+
+def normalize(word: str) -> str:
+    """Vault spelling → DPD spelling: lower case, ṁ → ṃ, apostrophes dropped."""
+    return word.lower().replace("ṁ", "ṃ").replace("’", "").replace("'", "")
+
+
+def sutta_key(arg: str) -> str:
+    """'MN 118' / 'mn118' / 'SN 56.11' → 'mn118' / 'sn56.11' (mūla file stem)."""
+    return re.sub(r"\s+", "", arg).lower()
+
+
+def display_id(key: str) -> str:
+    m = re.match(r"([a-z]+)(.*)", key)
+    return f"{m.group(1).upper()} {m.group(2)}" if m else key
+
+
+@dataclass
+class Gloss:
+    word: str
+    lemma: str = ""
+    grammar: str = ""
+    meaning: str = ""
+    split: str = ""
+    found: bool = False
+    parts: list[Gloss] = field(default_factory=list)
+
+
+class DPD:
+    def __init__(self, path: Path):
+        if not path.exists():
+            sys.exit(f"pali-study: DPD database not found at {path} (set PALI_DPD)")
+        self.db = sqlite3.connect(f"file:{path}?mode=ro", uri=True)
+        self.cache: dict[str, Gloss] = {}
+        self.release = self._release()
+
+    def _release(self) -> str:
+        try:
+            row = self.db.execute(
+                "select value from db_info where key='dpd_release_version'"
+            ).fetchone()
+            return row[0] if row else "unknown"
+        except sqlite3.Error:
+            return "unknown"
+
+    def _headword(self, hid: int) -> tuple[str, str, str, int]:
+        row = self.db.execute(
+            "select lemma_1, pos, coalesce(nullif(meaning_1,''), meaning_2), ebt_count "
+            "from dpd_headwords where id=?",
+            (hid,),
+        ).fetchone()
+        if not row:
+            return "", "", "", 0
+        lemma = re.sub(r"\s+\d+(\.\d+)?$", "", row[0])  # "suta 1" → "suta"
+        return lemma, row[1] or "", (row[2] or "").strip(), row[3] or 0
+
+    def _row(self, key: str):
+        return self.db.execute(
+            "select headwords, grammar, deconstructor from lookup where lookup_key=?", (key,)
+        ).fetchone()
+
+    def gloss(self, word: str, depth: int = 0) -> Gloss:
+        key = normalize(word)
+        if key in self.cache:
+            return self.cache[key]
+        g = Gloss(word=word)
+        row = self._row(key)
+        if row:
+            headwords = json.loads(row[0]) if row[0] else []
+            grammar = json.loads(row[1]) if row[1] else []
+            decon = json.loads(row[2]) if row[2] else []
+            if headwords:
+                # Prefer the headword most frequent in the early texts (DPD ebt_count), so
+                # e.g. "ahaṃ" resolves to the pronoun, not "aha" (day). Context-free: the
+                # sandhi pilot (Phase 1) replaces this with a scored choice.
+                cands = [self._headword(h) for h in headwords]
+                lemma, pos, meaning, _ = max(cands, key=lambda c: c[3])
+                ordered = sorted(grammar, key=lambda a: a[0] != lemma)
+                analyses = [f"{a[1]} {a[2]}".strip() for a in ordered if len(a) >= 3]
+                g.lemma, g.meaning, g.found = lemma, meaning, True
+                uniq = list(dict.fromkeys(analyses))
+                g.grammar = " / ".join(uniq[:3]) if uniq else pos
+                if len(uniq) > 3:
+                    g.grammar += f" (+{len(uniq) - 3})"
+            elif decon and depth == 0:
+                g.split = decon[0]
+                g.parts = [self.gloss(p.strip(), depth + 1) for p in decon[0].split("+")]
+                g.found = all(p.found for p in g.parts)
+        self.cache[key] = g
+        return g
+
+
+def read_segments(mula: Path, only: str | None = None):
+    """Yield (section, pali, english) from a mūla file's bold/italic line pairs.
+
+    With `only` (e.g. "SN 56.11"), read just that sutta's `## SN 56.11: ...` section of a
+    collection file.
+    """
+    section, pending = "", None
+    inside = only is None
+    for raw in mula.read_text(encoding="utf-8").splitlines():
+        line = raw.rstrip()
+        if m := SECTION.match(line):
+            if only is not None:
+                inside = m.group(1).startswith(f"{only}:")
+            section = m.group(1)
+            continue
+        if not inside:
+            continue
+        if m := PALI_LINE.match(line):
+            pending = m.group(1).rstrip("—").strip()
+            continue
+        if pending and (m := ENGLISH_LINE.match(line)):
+            yield section, pending, m.group(1).strip()
+            pending = None
+
+
+def known_words(vault: Path) -> set[str]:
+    f = vault / "study" / "Known Words.md"
+    if not f.exists():
+        return set()
+    words = set()
+    for line in f.read_text(encoding="utf-8").splitlines():
+        line = line.strip().lstrip("-*").strip()
+        if line and not line.startswith(("#", ">", "---")) and ":" not in line:
+            words.add(normalize(line.split()[0]))
+    return words
+
+
+def esc(s: str) -> str:
+    return s.replace("|", "\\|")
+
+
+def render(
+    key: str, vault: Path, mula: Path, dpd: DPD, known: set[str], only: str | None = None
+) -> str:
+    sid = display_id(key)
+    out: list[str] = []
+    meta = mula.read_text(encoding="utf-8")
+    if only:
+        head = re.search(rf"^## {re.escape(only)}:\s*([^—\n]+)", meta, re.M)
+        title = head.group(1).strip() if head else sid
+    else:
+        found = re.search(r"^title_pali:\s*(.+)$", meta, re.M)
+        title = found.group(1).strip() if found else sid
+    segs = list(read_segments(mula, only))
+    total = unknown = 0
+    body: list[str] = []
+    current = None
+    for section, pali, english in segs:
+        if section != current:
+            body.append(f"\n## {section}\n")
+            current = section
+        body.append(f"**{pali}**  \n*{english}*\n")
+        rows = []
+        seen = set()
+        for w in WORD.findall(pali):
+            n = normalize(w)
+            if n in seen or n in known:
+                continue
+            seen.add(n)
+            g = dpd.gloss(w)
+            total += 1
+            if not g.found:
+                unknown += 1
+            if g.split:
+                parts = " + ".join(
+                    f"{p.lemma or p.word} ({p.grammar or '?'})" for p in g.parts
+                )
+                meaning = "; ".join(p.meaning for p in g.parts if p.meaning)
+                rows.append(f"> | {esc(w)} | {esc(g.split)} | {esc(parts)} | {esc(meaning)} |")
+            elif g.found:
+                form = f"{esc(g.lemma)} · {esc(g.grammar)}"
+                rows.append(f"> | {esc(w)} | | {form} | {esc(g.meaning)} |")
+            else:
+                rows.append(f"> | {esc(w)} | | *not in DPD* | |")
+        if rows:
+            body.append("> [!note]- Words")
+            body.append("> | Word | Split | Dictionary form · grammar | Meaning |")
+            body.append("> |---|---|---|---|")
+            body.extend(rows)
+            body.append("")
+    out.append("---")
+    out.append(f'title: "{sid} Study"')
+    out.append("type: study")
+    out.append("generated: true")
+    out.append(f"generator: pali-nlp {VERSION}")
+    out.append(f"dpd_release: {dpd.release}")
+    out.append(f"source: {mula.relative_to(vault).as_posix()}")
+    out.append(f"created: {date.today().isoformat()}")
+    out.append("---\n")
+    link = mula.stem if only else key
+    out.append(f"[[Tipitaka]] › [[{link}|{sid}]] › Study\n")
+    out.append(f"# 📖 {sid} — {title}: study page\n")
+    out.append(
+        "> [!info] How to read this page\n"
+        "> Each Pāli line is followed by Bhante Sujato's English. Open **Words** under a line for "
+        "each word's dictionary form, grammar and meaning (from the Digital Pāḷi Dictionary). "
+        "**Split** shows merged words (sandhi) pulled apart. Words in "
+        "[[Known Words]] are left out, so the page thins as you learn.\n"
+        f"> *Generated by pali-nlp {VERSION} from DPD {dpd.release}. "
+        "Do not edit by hand: it is regenerated. Grammar lists up to three possible "
+        "readings (DPD's order, not chosen by context); (+n) means n more.*\n"
+    )
+    out.append(
+        f"*{len(segs)} lines · {total} word notes · {unknown} not resolved by DPD*\n"
+    )
+    out.extend(body)
+    out.append("\n---\n*Translation: Bhante Sujato (SuttaCentral), used with his permission. "
+               "Dictionary: Digital Pāḷi Dictionary by Bodhirasa, CC BY-NC-SA 4.0.*")
+    return "\n".join(out) + "\n"
+
+
+def find_mula(vault: Path, key: str) -> tuple[Path, str | None]:
+    """The sutta's own file, or its collection file plus the section to read."""
+    root = vault / "mula"
+    hits = sorted(root.rglob(f"{key}.md")) or sorted(
+        root.rglob(f"{key.replace('.', '_')}.md")  # SN/AN files: sn56_11.md
+    )
+    if hits:
+        return hits[0], None
+    if "." in key:  # SN 56.11 inside sn56.md
+        coll = sorted(root.rglob(f"{key.split('.')[0]}.md"))
+        sid = display_id(key)
+        if coll and f"## {sid}:" in coll[0].read_text(encoding="utf-8"):
+            return coll[0], sid
+    sys.exit(f"pali-study: no mūla file for {display_id(key)} under {root}")
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(prog="pali-study", description=__doc__.split("\n\n")[0])
+    ap.add_argument("sutta", nargs="+", help="e.g. MN118, 'MN 118', SN56.11")
+    ap.add_argument("--vault", type=Path, default=Path(os.environ.get("PALI_VAULT", DEFAULT_VAULT)))
+    ap.add_argument("--dpd", type=Path, default=Path(os.environ.get("PALI_DPD", DEFAULT_DPD)))
+    ap.add_argument("--stdout", action="store_true", help="print instead of writing the page")
+    a = ap.parse_args(argv)
+    key = sutta_key(" ".join(a.sutta))
+    mula, only = find_mula(a.vault, key)
+    page = render(key, a.vault, mula, DPD(a.dpd), known_words(a.vault), only)
+    if a.stdout:
+        sys.stdout.write(page)
+        return 0
+    dest = a.vault / "study" / f"{display_id(key)} Study.md"
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(page, encoding="utf-8")
+    print(dest)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
