@@ -215,8 +215,11 @@ class DPDExpander:
     # Public API
     # ------------------------------------------------------------------
 
-    def lemmas(self, token: str, _depth: int = 0) -> set[str]:
-        """DPD lemma(s) for a Pāḷi word form, plus compound and sandhi parts."""
+    def lemmas(self, token: str, _depth: int = 0, sandhi: bool = True) -> set[str]:
+        """DPD lemma(s) for a Pāḷi word form, plus compound and sandhi parts.
+
+        ``sandhi=False`` leaves out the deconstructor's splits, which for an inflected form can
+        misread its ending as a word (``dukkhassa`` → ``dukkha + assa``)."""
         token = normalize_nigghita(token.strip())
         if not token or self._stub or self._conn is None:
             return set()
@@ -247,7 +250,7 @@ class DPDExpander:
                 continue
             out.add(record.lemma)
             out.update(record.compound_parts)
-        if decompositions and _depth < _MAX_DEPTH:
+        if sandhi and decompositions and _depth < _MAX_DEPTH:
             for decomposition in decompositions:
                 for part in (p.strip() for p in decomposition.split("+")):
                     if part and part not in out:

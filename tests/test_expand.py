@@ -99,6 +99,15 @@ def test_lemmas_sandhi_parts(exp):
     assert {"dukkha", "iti"} <= exp.lemmas("dukkhassāti")
 
 
+def test_lemmas_without_sandhi_keeps_headwords_drops_splits(exp):
+    with_splits = exp.lemmas("dukkhassāti")
+    without = exp.lemmas("dukkhassāti", sandhi=False)
+    # control: the split is there by default
+    assert "iti" in with_splits and "iti" not in without
+    # compound parts stay
+    assert exp.lemmas("dukkhanirodha", sandhi=False) >= {"dukkha", "nirodha"}
+
+
 def test_lemmas_resolves_headword(exp):
     assert "taṇhā" in exp.lemmas("taṇhā")
 
