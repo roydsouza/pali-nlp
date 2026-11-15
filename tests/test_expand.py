@@ -216,3 +216,8 @@ def test_call_timings(exp):
     for label, ms in timings.items():
         print(f"[timing] {label}: {ms:.3f} ms/call (budget {TIMING_BUDGET_MS} ms)")
         assert ms < TIMING_BUDGET_MS, label
+
+
+def test_frequency_prefers_the_common_homograph(exp):
+    assert exp.frequency("saññā") > exp.frequency("sanna") >= 0
+    assert exp.frequency("zzzz") == 0

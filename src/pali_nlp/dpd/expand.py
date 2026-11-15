@@ -336,6 +336,10 @@ class DPDExpander:
                         return out
         return out
 
+    def frequency(self, lemma: str) -> int:
+        """Occurrences of a lemma in the early texts (DPD ``ebt_count``); 0 if unknown."""
+        return self._ebt_count(normalize_nigghita(lemma.strip()))
+
     # ------------------------------------------------------------------
     # Internals: headword map
     # ------------------------------------------------------------------
