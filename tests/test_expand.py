@@ -221,3 +221,20 @@ def test_call_timings(exp):
 def test_frequency_prefers_the_common_homograph(exp):
     assert exp.frequency("saññā") > exp.frequency("sanna") >= 0
     assert exp.frequency("zzzz") == 0
+
+
+def test_cache_is_json_and_a_pickle_is_never_loaded(tmp_path):
+    """Lilith 2026-11-27: a replaced cache file must not run code."""
+    import pickle
+    from pali_nlp.dpd import expand as ex
+
+    class Boom:
+        def __reduce__(self):
+            return (open, (str(tmp_path / "PWNED"), "w"))
+
+    assert ex._HEADWORD_CACHE_NAME.endswith(".json")
+    (tmp_path / ex._HEADWORD_CACHE_NAME).write_bytes(pickle.dumps({"signature": None, "rows": [Boom()]}))
+    (tmp_path / "dpd-headwords.pkl").write_bytes(pickle.dumps(Boom()))
+    e = DPDExpander(db_path=tmp_path / "nonexistent.db", cache_dir=tmp_path)
+    assert e._read_headword_cache(tmp_path / ex._HEADWORD_CACHE_NAME) is None
+    assert not (tmp_path / "PWNED").exists()

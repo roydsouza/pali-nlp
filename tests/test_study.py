@@ -3,6 +3,8 @@
 import json
 import sqlite3
 
+import pytest
+
 from pali_nlp.scripts import study
 
 
@@ -60,7 +62,7 @@ def test_render_page(tmp_path):
     page = study.render("mn1", vault, mula, study.DPD(tmp_path / "d.db"), set())
     assert "**Evāhaṁ**" in page and "*Thus I.*" in page
     assert "evaṃ + ahaṃ" in page
-    assert "source: mula/sutta/x/mn1.md" in page
+    assert 'source: "mula/sutta/x/mn1.md"' in page
 
 
 def test_sutta_inside_collection_file(tmp_path):
@@ -77,3 +79,71 @@ def test_sutta_inside_collection_file(tmp_path):
     page = study.render("sn56.11", vault, mula, study.DPD(tmp_path / "d.db"), set(), only)
     assert "*Thus.*" in page and "wrong sutta" not in page
     assert "SN 56.11 — Wheel" in page
+
+
+# --- Lilith's block, 2026-11-27 -------------------------------------------
+
+@pytest.mark.parametrize("bad", ["../../outside/secret", "mn*", "mn1/../../x", "mn[1]", "", "mn1.md"])
+def test_sutta_key_refuses_paths_and_globs(bad):
+    with pytest.raises(SystemExit):
+        study.sutta_key(bad)
+
+
+def test_find_mula_ignores_symlinks(tmp_path):
+    vault = tmp_path / "v"
+    (vault / "mula").mkdir(parents=True)
+    outside = tmp_path / "secret.md"
+    outside.write_text("SECRET")
+    (vault / "mula" / "mn1.md").symlink_to(outside)
+    with pytest.raises(SystemExit):
+        study.find_mula(vault, "mn1")
+    real = tmp_path / "elsewhere"
+    (real / "deep").mkdir(parents=True)
+    (real / "deep" / "mn2.md").write_text("SECRET")
+    (vault / "mula" / "linkdir").symlink_to(real)
+    with pytest.raises(SystemExit):
+        study.find_mula(vault, "mn2")
+
+
+def test_source_text_is_inert(tmp_path):
+    _fake_dpd(tmp_path / "d.db")
+    vault = tmp_path / "v"
+    mula = vault / "mula" / "mn1.md"
+    mula.parent.mkdir(parents=True)
+    mula.write_text(
+        "---\ntitle_pali: Nice ![[Secrets]]\n---\n## Opening\n\n"
+        "**sati ![[Embed]]**  \n*mind [[Note]] <b>x</b> #tag*\n"
+    )
+    page = study.render("mn1", vault, mula, study.DPD(tmp_path / "d.db"), set())
+    for live in ("![[Embed]]", "[[Note]]", "![[Secrets]]", "<b>", " #tag"):
+        assert live not in page
+    assert "\\[\\[Note\\]\\]" in page
+
+
+def test_release_value_cannot_add_frontmatter_keys(tmp_path):
+    _fake_dpd(tmp_path / "d.db")
+    db = sqlite3.connect(tmp_path / "d.db")
+    db.execute("update db_info set value=? where key='dpd_release_version'", ("1\nhacked: true",))
+    db.commit()
+    db.close()
+    vault = tmp_path / "v"
+    mula = vault / "mula" / "mn1.md"
+    mula.parent.mkdir(parents=True)
+    mula.write_text("## Opening\n\n**Evaṁ**  \n*Thus.*\n")
+    page = study.render("mn1", vault, mula, study.DPD(tmp_path / "d.db"), set())
+    front = page.split("---")[1]
+    assert "\nhacked: true" not in front
+    assert 'dpd_release: "1\\nhacked: true"' in front
+
+
+def test_main_refuses_symlinked_study_dir(tmp_path, monkeypatch):
+    _fake_dpd(tmp_path / "d.db")
+    vault = tmp_path / "v"
+    (vault / "mula").mkdir(parents=True)
+    (vault / "mula" / "mn1.md").write_text("## Opening\n\n**Evaṁ**  \n*Thus.*\n")
+    outside = tmp_path / "out"
+    outside.mkdir()
+    (vault / "study").symlink_to(outside)
+    with pytest.raises(SystemExit):
+        study.main(["mn1", "--vault", str(vault), "--dpd", str(tmp_path / "d.db")])
+    assert not any(outside.iterdir())

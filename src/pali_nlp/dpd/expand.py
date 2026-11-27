@@ -52,7 +52,7 @@ The four functions Galena asked for (methods of :class:`DPDExpander`):
 Costs: after the one-time load (headword map from cache ≈ 0.15 s, cold ≈ 5 s;
 fold table built once ≈ 5 s and then read on demand) every call is a handful
 of indexed queries and dict lookups, well under a tenth of a millisecond.
-The caches live in ``~/.cache/pali-nlp`` (≈ 10 MB pickle + ≈ 230 MB fold
+The caches live in ``~/.cache/pali-nlp`` (≈ 10 MB JSON + ≈ 230 MB fold
 table) and are keyed to the database file's mtime and size, rebuilding
 themselves when DPD is updated; if the cache directory is not writable the
 module falls back to an in-memory table and keeps working.
@@ -62,7 +62,6 @@ from __future__ import annotations
 
 import json
 import os
-import pickle
 import re
 import sqlite3
 import unicodedata
@@ -75,9 +74,9 @@ __all__ = ["DPDExpander", "Headword", "collapse_doubles", "fold", "normalize_nig
 DEFAULT_DB_PATH = Path.home() / ".local/share/pali-nlp/dpd/current/dpd.db"
 DEFAULT_CACHE_DIR = Path.home() / ".cache/pali-nlp"
 
-_CACHE_VERSION = 2
+_CACHE_VERSION = 3
 _FOLD_CACHE_NAME = "dpd-fold.sqlite"
-_HEADWORD_CACHE_NAME = "dpd-headwords.pkl"
+_HEADWORD_CACHE_NAME = "dpd-headwords.json"
 _EXACT_N = 0
 _EXACT_M = 1
 _COLLAPSED_N = 2
@@ -386,20 +385,28 @@ class DPDExpander:
         try:
             if not cache_path.is_file():
                 return None
-            with cache_path.open("rb") as fh:
-                payload = pickle.load(fh)
-            if payload.get("signature") != self._cache_signature() or payload.get("rows") is None:
+            # JSON, never pickle: a cache file someone else could replace must not
+            # be able to run code when it is loaded.
+            with cache_path.open("r", encoding="utf-8") as fh:
+                payload = json.load(fh)
+            sig = self._cache_signature()
+            if not isinstance(payload, dict) or sig is None or payload.get("signature") != list(sig):
                 return None
-            return payload["rows"]
-        except (OSError, pickle.UnpicklingError, KeyError, EOFError):
+            rows = payload.get("rows")
+            if not isinstance(rows, list) or not all(
+                isinstance(r, list) and len(r) == 7 for r in rows
+            ):
+                return None
+            return [tuple(r) for r in rows]
+        except (OSError, ValueError, KeyError):
             return None
 
     def _write_headword_cache(self, cache_path: Path, rows) -> None:
         try:
             self._cache_dir.mkdir(parents=True, exist_ok=True)
             tmp = cache_path.with_suffix(f".tmp-{os.getpid()}")
-            with tmp.open("wb") as fh:
-                pickle.dump({"signature": self._cache_signature(), "rows": rows}, fh)
+            with tmp.open("w", encoding="utf-8") as fh:
+                json.dump({"signature": list(self._cache_signature() or ()), "rows": [list(r) for r in rows]}, fh, ensure_ascii=False)
             os.replace(tmp, cache_path)
         except OSError:
             pass
