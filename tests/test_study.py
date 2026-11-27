@@ -152,3 +152,34 @@ def test_main_refuses_symlinked_study_dir(tmp_path, monkeypatch):
 def test_unicode_line_separators_become_spaces():
     assert "\u2028" not in study.esc("a\u2028# b\u2029c")
     assert study.esc("a\u2028# b") == "a \\# b"
+
+
+def test_decomposed_input_tokenizes_as_one_word(tmp_path):
+    """Lilith 2026-11-27: a + U+0304 split the word in two before NFC."""
+    import unicodedata
+    _fake_dpd(tmp_path / "d.db")
+    vault = tmp_path / "v"
+    mula = vault / "mula" / "mn1.md"
+    mula.parent.mkdir(parents=True)
+    decomposed = unicodedata.normalize("NFD", "Evāhaṁ")
+    assert decomposed != "Evāhaṁ"
+    mula.write_text(f"## Opening\n\n**{decomposed}**  \n*Thus I.*\n")
+    page = study.render("mn1", vault, mula, study.DPD(tmp_path / "d.db"), set())
+    assert "evaṃ + ahaṃ" in page
+    assert "not in DPD" not in page
+
+
+def test_partial_split_is_never_printed(tmp_path):
+    _fake_dpd(tmp_path / "d.db")
+    db = sqlite3.connect(tmp_path / "d.db")
+    db.execute("insert into lookup values (?,?,?,?)",
+               ("evaxyz", "", "", json.dumps(["evaṃ + xyz"])))
+    db.execute("insert into lookup values (?,?,?,?)",
+               ("ahevaṃ", "", "", json.dumps(["aha + qqq", "ahaṃ + evaṃ"])))
+    db.commit()
+    db.close()
+    d = study.DPD(tmp_path / "d.db")
+    g = d.gloss("evaxyz")
+    assert (g.found, g.split) == (False, "")
+    g2 = d.gloss("ahevaṃ")
+    assert (g2.found, g2.split) == (True, "ahaṃ + evaṃ")

@@ -27,6 +27,7 @@ import os
 import re
 import sqlite3
 import sys
+import unicodedata
 from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
@@ -44,9 +45,14 @@ SECTION = re.compile(r"^##\s+(.+)$")
 WORD = re.compile(r"[^\W\d_]+(?:[’'][^\W\d_]+)?")
 
 
+def nfc(text: str) -> str:
+    """Composed Unicode, so a decomposed ā (a + U+0304) is one letter to the tokenizer."""
+    return unicodedata.normalize("NFC", text)
+
+
 def normalize(word: str) -> str:
-    """Vault spelling → DPD spelling: lower case, ṁ → ṃ, apostrophes dropped."""
-    return word.lower().replace("ṁ", "ṃ").replace("’", "").replace("'", "")
+    """Vault spelling → DPD spelling: NFC, lower case, ṁ → ṃ, apostrophes dropped."""
+    return nfc(word).lower().replace("ṁ", "ṃ").replace("’", "").replace("'", "")
 
 
 SUTTA_KEY = re.compile(r"[a-z]{2,5}\d{1,4}(?:\.\d{1,4}){0,2}")
@@ -137,9 +143,13 @@ class DPD:
                 if len(uniq) > 3:
                     g.grammar += f" (+{len(uniq) - 3})"
             elif decon and depth == 0:
-                g.split = decon[0]
-                g.parts = [self.gloss(p.strip(), depth + 1) for p in decon[0].split("+")]
-                g.found = all(p.found for p in g.parts)
+                # Take the first of DPD's splits whose every part resolves. A split with
+                # an unresolved part is never printed: the word counts as unresolved.
+                for option in decon:
+                    parts = [self.gloss(p.strip(), depth + 1) for p in option.split("+")]
+                    if parts and all(p.found for p in parts):
+                        g.split, g.parts, g.found = option, parts, True
+                        break
         self.cache[key] = g
         return g
 
@@ -217,6 +227,7 @@ def render(
     body: list[str] = []
     current = None
     for section, pali, english in segs:
+        section, pali, english = nfc(section), nfc(pali), nfc(english)
         if section != current:
             body.append(f"\n## {esc(section)}\n")
             current = section
