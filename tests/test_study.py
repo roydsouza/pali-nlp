@@ -147,3 +147,8 @@ def test_main_refuses_symlinked_study_dir(tmp_path, monkeypatch):
     with pytest.raises(SystemExit):
         study.main(["mn1", "--vault", str(vault), "--dpd", str(tmp_path / "d.db")])
     assert not any(outside.iterdir())
+
+
+def test_unicode_line_separators_become_spaces():
+    assert "\u2028" not in study.esc("a\u2028# b\u2029c")
+    assert study.esc("a\u2028# b") == "a \\# b"

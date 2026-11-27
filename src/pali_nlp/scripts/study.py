@@ -191,7 +191,7 @@ def esc(s: str) -> str:
     and line breaks and control characters become spaces, so a line from a source
     file can only ever render as the text it is.
     """
-    s = "".join(" " if (ord(c) < 32 or 0x7F <= ord(c) < 0xA0) else c for c in s)
+    s = "".join(" " if (ord(c) < 32 or 0x7F <= ord(c) < 0xA0 or c in "\u2028\u2029") else c for c in s)
     return _MD_SPECIAL.sub(r"\\\1", s)
 
 
