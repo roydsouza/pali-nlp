@@ -142,16 +142,22 @@ class DPD:
                 g.grammar = " / ".join(uniq[:3]) if uniq else pos
                 if len(uniq) > 3:
                     g.grammar += f" (+{len(uniq) - 3})"
-            elif decon and depth == 0:
-                # Take the first of DPD's splits whose every part resolves. A split with
-                # an unresolved part is never printed: the word counts as unresolved.
-                for option in decon:
-                    parts = [self.gloss(p.strip(), depth + 1) for p in option.split("+")]
-                    if parts and all(p.found for p in parts):
-                        g.split, g.parts, g.found = option, parts, True
-                        break
+            # A split is shown when DPD has no grammar for the form (a deconstructor-only
+            # row, or headwords with empty grammar such as yadidaṃ → yad + idaṃ); the
+            # headword's lemma and meaning stay on the Gloss as well.
+            if decon and depth == 0 and not grammar:
+                self._split(g, decon, depth)
         self.cache[key] = g
         return g
+
+    def _split(self, g: Gloss, decon: list[str], depth: int) -> None:
+        """The first of DPD's splits whose every part resolves. A split with an
+        unresolved part is never printed; without one the Gloss keeps what it had."""
+        for option in decon:
+            parts = [self.gloss(p.strip(), depth + 1) for p in option.split("+")]
+            if parts and all(p.found for p in parts):
+                g.split, g.parts, g.found = option, parts, True
+                return
 
 
 def read_segments(mula: Path, only: str | None = None):

@@ -183,3 +183,18 @@ def test_partial_split_is_never_printed(tmp_path):
     assert (g.found, g.split) == (False, "")
     g2 = d.gloss("ahevaṃ")
     assert (g2.found, g2.split) == (True, "ahaṃ + evaṃ")
+
+
+def test_headwords_without_grammar_still_show_the_split(tmp_path):
+    """Minerva 2026-11-27: yadidaṃ has a headword, empty grammar and a deconstructor."""
+    _fake_dpd(tmp_path / "d.db")
+    db = sqlite3.connect(tmp_path / "d.db")
+    db.execute("insert into dpd_headwords values (?,?,?,?,?,?)", (9, "yadidaṃ", "ind", "that is", "", 300))
+    db.execute("insert into lookup values (?,?,?,?)", ("yad", "[3]", json.dumps([["yad", "pron", "nt nom sg"]]), ""))
+    db.execute("insert into lookup values (?,?,?,?)", ("idaṃ", "[3]", json.dumps([["idaṃ", "pron", "nt nom sg"]]), ""))
+    db.execute("insert into lookup values (?,?,?,?)", ("yadidaṃ", "[9]", "", json.dumps(["yad + idaṃ"])))
+    db.commit()
+    db.close()
+    g = study.DPD(tmp_path / "d.db").gloss("yadidaṃ")
+    assert g.split == "yad + idaṃ" and g.found
+    assert g.lemma == "yadidaṃ" and g.meaning == "that is"
