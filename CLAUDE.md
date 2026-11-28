@@ -36,8 +36,8 @@ pali-nlp/
 pip install -e ".[dev]"
 
 # 2. Set environment variables
-export PALI_VAULT=/Users/rds/pali_canon
-export PALI_DPD=/Users/rds/pali-nlp/data/dpd.db
+export PALI_VAULT="$HOME/path/to/your/Tipitaka/vault"
+export PALI_DPD="$HOME/pali-nlp/data/dpd.db"
 
 # 3. Download the DPD database (one-time, ~500MB)
 #    https://github.com/digitalpalidictionary/dpd-db/releases

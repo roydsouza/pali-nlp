@@ -19,8 +19,8 @@ https://github.com/suttacentral/bilara-data — credit SuttaCentral and Bhikkhu
 Sujato when these fixtures are used.
 
 **The Python scripts** in this directory (`pali_fixtures.py`,
-`score_baseline.py`) are **not covered by this notice**; they follow the
-repository's licensing.
+`score_baseline.py`) are **not covered by this notice**; they are under the
+repository's MIT licence (`LICENSE` at the top of the repository).
 
 `MANIFEST.json` and the Markdown files in this directory are documentation of
 the above and follow the same split: the DPD-derived fields in the manifest

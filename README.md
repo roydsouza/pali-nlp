@@ -61,7 +61,7 @@ cd $PALI_VAULT && python3 scratch/validate_links.py
 ## Documentation
 
 For CLI usage, references, and Obsidian setup, see the workstation tutorial:
-* [Tutorial 7: Vocabulary Spaced Repetition (SRS)](file:///Users/rds/pali_canon/tutorial/07_vocabulary_srs.md)
+* Tutorial 7: Vocabulary Spaced Repetition (SRS), at `tutorial/07_vocabulary_srs.md` in the Tipitaka vault (`$PALI_VAULT`)
 
 
 ---
@@ -103,3 +103,7 @@ src/pali_nlp/
 pytest          # 19 tests, no DB required
 ruff check src/ tests/
 ```
+
+## License
+
+The code is MIT-licensed (see [`LICENSE`](LICENSE)). The fixture data in `tests/gold/` is derived from the Digital Pāḷi Dictionary and is licensed separately under CC BY-NC-SA 4.0 (see [`tests/gold/LICENSE`](tests/gold/LICENSE)).
