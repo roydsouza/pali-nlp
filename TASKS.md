@@ -13,14 +13,16 @@ verified, with evidence linked from the project vault's Progress Log.
 - [x] DPD 2026-10-26 pinned at `~/.local/share/pali-nlp/dpd/current` (89,763 headwords, 852,425 split forms); monthly updater on launchd (28th 03:15)
 - [x] bilara-data pinned: rev `1916f653`, sparse `root/pli/ms` + `translation/en/{sujato,brahmali}`, 12,001 files, pin record `PIN.md` (2026-11-27)
 - [x] CSCD pinned: rev `f588771`, `~/.local/share/pali-nlp/cscd/src` (2026-11-27)
-- [x] Reference fixtures generated for the three pilot suttas (1,040 unique tokens with exact DPD rows; 126 split-bearing records); provenance check in progress (2026-11-27)
-- [ ] Repository README and developer docs (on branch `docs/design` `dd67118`, pending the owner's wording answer)
+- [x] Reference fixtures generated for the three pilot suttas (1,040 unique tokens with exact DPD rows; 126 split-bearing records); provenance check passed (2026-11-27)
+- [x] Repository README and developer docs (on branch `docs/design` `dd67118`, merged to `main` `ca3e410`, 2026-11-27)
 - [x] Survey of existing Pāli tools folded into the design (2026-11-27)
 
 ## Phase 1 · Sandhi pilot — fixtures in, scoring next
 
 - [x] Reference fixtures: MN 10 (461 unique tokens), MN 118 (339), SN 56.11 (240), DPD-derived with exact provenance (2026-11-27)
-- [ ] Provenance check of the fixtures passes, and any expert-annotated gold joins the set
+- [x] Fixtures, generator and baseline scoring harness in `tests/gold/` (branch `b3-gold`, pending review and merge, 2026-11-27)
+- [x] Provenance check of the fixtures passes (2026-11-27)
+- [ ] Any expert-annotated gold joins the set
 - [ ] DPD splitter wrapped, with the over-splitting filter
 - [ ] Splitter scored against the fixtures; results recorded
 - [ ] Reviewer attack pass on the parser

@@ -1,0 +1,46 @@
+{
+ "type": "pali-nlp reference fixtures (DPD-derived, not independent gold)",
+ "generated": "2026-11-27",
+ "generated_by": "tests/gold/pali_fixtures.py, from design rev 4 provenance rules",
+ "dpd_release": "v0.4.20261026",
+ "dpd_path": "~/.local/share/pali-nlp/dpd/current/dpd.db",
+ "helper_commit": "977b850e25e2b012e03534edd059910132d17208",
+ "tipitaka_revision": "99e1a0d5b911c46d6d29c76d56700602e1c6a12d",
+ "tipitaka_revision_source": "recorded from the independent provenance check (2026-11-27); the generator does not read the vault's git metadata",
+ "source": "Tipitaka vault mūla files, read with pali_nlp study-v0 helpers",
+ "mula_hashes": {
+  "mn10.md": "9d91c7fc4cc46b593e756793ae6a9fca8ebe44bf3e0036e046e63929d4880a8e",
+  "mn118.md": "04c468fcff06982635132b478fb6149f29e1711c3ddff8fbb966773c018d60cf",
+  "sn56.md": "20bf71de75987b5363996f976326d40f3cd6c753a9da411e08f27dea11511cb2"
+ },
+ "suttas": [
+  "MN 10",
+  "MN 118",
+  "SN 56.11"
+ ],
+ "totals": {
+  "MN 10": {
+   "lines": 177,
+   "tokens": 2256,
+   "unique": 461,
+   "headword-hit": 457,
+   "split-candidates": 3,
+   "miss": 1
+  },
+  "MN 118": {
+   "lines": 143,
+   "tokens": 1480,
+   "unique": 339,
+   "headword-hit": 333,
+   "split-candidates": 5,
+   "miss": 1
+  },
+  "SN 56.11": {
+   "lines": 55,
+   "tokens": 597,
+   "unique": 240,
+   "headword-hit": 238,
+   "miss": 2
+  }
+ }
+}

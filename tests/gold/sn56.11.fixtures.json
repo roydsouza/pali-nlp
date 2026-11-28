@@ -1,0 +1,10085 @@
+{
+ "sutta": "SN 56.11",
+ "mula_file": "sn56.md",
+ "section_filter": "SN 56.11",
+ "dpd_release": "v0.4.20261026",
+ "provenance": "DPD-derived; each token stores the exact lookup-table row (headword IDs, grammar JSON, deconstructor splits) at the release above. Mūla read at Tipitaka revision 99e1a0d5b911c46d6d29c76d56700602e1c6a12d (recorded from the independent provenance check), helpers at 977b850e25e2b012e03534edd059910132d17208.",
+ "lines": 55,
+ "tokens_total": 597,
+ "tokens_unique": 240,
+ "status_counts": {
+  "headword-hit": 238,
+  "miss": 2
+ },
+ "tokens": [
+  {
+   "form": "abbhuggacchi",
+   "lookup_key": "abbhuggacchi",
+   "status": "headword-hit",
+   "headword_ids": [
+    7318
+   ],
+   "grammar": [
+    [
+     "abbhuggacchi",
+     "verb",
+     "aor 3rd sg"
+    ],
+    [
+     "abbhuggacchi",
+     "verb",
+     "aor 2nd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Itiha tena khaṇena tena layena tena muhuttena yāva brahmalokā saddo abbhuggacchi."
+   }
+  },
+  {
+   "form": "abhinandunti",
+   "lookup_key": "abhinandunti",
+   "status": "headword-hit",
+   "headword_ids": [
+    7791
+   ],
+   "grammar": [],
+   "splits": [
+    "abhinanduṃ + iti"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Attamanā pañcavaggiyā bhikkhū bhagavato bhāsitaṁ abhinandunti."
+   }
+  },
+  {
+   "form": "abhisambuddho’ti",
+   "lookup_key": "abhisambuddhoti",
+   "status": "headword-hit",
+   "headword_ids": [
+    8235,
+    8236,
+    80734
+   ],
+   "grammar": [],
+   "splits": [
+    "abhisambuddho + iti"
+   ],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "abhisambuddhā",
+   "lookup_key": "abhisambuddhā",
+   "status": "headword-hit",
+   "headword_ids": [
+    8235,
+    8236,
+    80734
+   ],
+   "grammar": [
+    [
+     "abhisambuddha",
+     "pp",
+     "masc nom pl"
+    ],
+    [
+     "abhisambuddha",
+     "pp",
+     "fem nom sg"
+    ],
+    [
+     "abhisambuddha",
+     "pp",
+     "fem nom pl"
+    ],
+    [
+     "abhisambuddha",
+     "pp",
+     "nt nom pl"
+    ],
+    [
+     "abhisambuddha",
+     "pp",
+     "fem acc pl"
+    ],
+    [
+     "abhisambuddha",
+     "pp",
+     "masc abl sg"
+    ],
+    [
+     "abhisambuddha",
+     "pp",
+     "nt abl sg"
+    ],
+    [
+     "abhisambuddha",
+     "pp",
+     "masc voc sg"
+    ],
+    [
+     "abhisambuddha",
+     "pp",
+     "masc voc pl"
+    ],
+    [
+     "abhisambuddha",
+     "pp",
+     "fem voc pl"
+    ],
+    [
+     "abhisambuddha",
+     "pp",
+     "nt voc sg"
+    ],
+    [
+     "abhisambuddha",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "abhisambuddha",
+     "noun",
+     "masc instr sg"
+    ],
+    [
+     "abhisambuddha",
+     "noun",
+     "masc abl sg"
+    ],
+    [
+     "abhisambuddha",
+     "noun",
+     "masc voc sg"
+    ],
+    [
+     "abhisambuddha",
+     "noun",
+     "masc voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+   }
+  },
+  {
+   "form": "abhiññāya",
+   "lookup_key": "abhiññāya",
+   "status": "headword-hit",
+   "headword_ids": [
+    7674,
+    7679,
+    7680,
+    7691
+   ],
+   "grammar": [
+    [
+     "abhiñña",
+     "adj",
+     "fem instr sg"
+    ],
+    [
+     "abhiñña",
+     "adj",
+     "masc dat sg"
+    ],
+    [
+     "abhiñña",
+     "adj",
+     "fem dat sg"
+    ],
+    [
+     "abhiñña",
+     "adj",
+     "nt dat sg"
+    ],
+    [
+     "abhiñña",
+     "adj",
+     "fem abl sg"
+    ],
+    [
+     "abhiñña",
+     "adj",
+     "fem gen sg"
+    ],
+    [
+     "abhiñña",
+     "adj",
+     "fem loc sg"
+    ],
+    [
+     "abhiññā",
+     "noun",
+     "fem instr sg"
+    ],
+    [
+     "abhiññā",
+     "noun",
+     "fem dat sg"
+    ],
+    [
+     "abhiññā",
+     "noun",
+     "fem abl sg"
+    ],
+    [
+     "abhiññā",
+     "noun",
+     "fem gen sg"
+    ],
+    [
+     "abhiññā",
+     "noun",
+     "fem loc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+   }
+  },
+  {
+   "form": "ahosi",
+   "lookup_key": "ahosi",
+   "status": "headword-hit",
+   "headword_ids": [
+    10961
+   ],
+   "grammar": [
+    [
+     "ahosi",
+     "verb",
+     "aor 3rd sg"
+    ],
+    [
+     "ahosi",
+     "verb",
+     "aor 2nd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "ahosīti",
+   "lookup_key": "ahosīti",
+   "status": "headword-hit",
+   "headword_ids": [
+    10961
+   ],
+   "grammar": [],
+   "splits": [
+    "ahosi + iti"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Iti hidaṁ āyasmato koṇḍaññassa “aññāsikoṇḍañño” tveva nāmaṁ ahosīti."
+   }
+  },
+  {
+   "form": "akuppā",
+   "lookup_key": "akuppā",
+   "status": "headword-hit",
+   "headword_ids": [
+    231,
+    232,
+    233
+   ],
+   "grammar": [
+    [
+     "akuppa",
+     "ptp",
+     "masc nom pl"
+    ],
+    [
+     "akuppa",
+     "ptp",
+     "fem nom sg"
+    ],
+    [
+     "akuppa",
+     "ptp",
+     "fem nom pl"
+    ],
+    [
+     "akuppa",
+     "ptp",
+     "nt nom pl"
+    ],
+    [
+     "akuppa",
+     "ptp",
+     "fem acc pl"
+    ],
+    [
+     "akuppa",
+     "ptp",
+     "masc abl sg"
+    ],
+    [
+     "akuppa",
+     "ptp",
+     "nt abl sg"
+    ],
+    [
+     "akuppa",
+     "ptp",
+     "masc voc sg"
+    ],
+    [
+     "akuppa",
+     "ptp",
+     "masc voc pl"
+    ],
+    [
+     "akuppa",
+     "ptp",
+     "fem voc pl"
+    ],
+    [
+     "akuppa",
+     "ptp",
+     "nt voc sg"
+    ],
+    [
+     "akuppa",
+     "noun",
+     "nt nom pl"
+    ],
+    [
+     "akuppa",
+     "noun",
+     "nt instr sg"
+    ],
+    [
+     "akuppa",
+     "noun",
+     "nt abl sg"
+    ],
+    [
+     "akuppa",
+     "noun",
+     "nt voc sg"
+    ],
+    [
+     "akuppa",
+     "noun",
+     "nt voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘akuppā me vimutti, ayamantimā jāti, natthi dāni punabbhavo’”ti."
+   }
+  },
+  {
+   "form": "ananussutesu",
+   "lookup_key": "ananussutesu",
+   "status": "headword-hit",
+   "headword_ids": [
+    3657
+   ],
+   "grammar": [
+    [
+     "ananussuta",
+     "pp",
+     "masc loc pl"
+    ],
+    [
+     "ananussuta",
+     "pp",
+     "nt loc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 8,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Idaṁ dukkhaṁ ariyasaccan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+   }
+  },
+  {
+   "form": "anariyo",
+   "lookup_key": "anariyo",
+   "status": "headword-hit",
+   "headword_ids": [
+    3815,
+    3816
+   ],
+   "grammar": [
+    [
+     "anariya",
+     "adj",
+     "masc nom sg"
+    ],
+    [
+     "anariya",
+     "noun",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yo cāyaṁ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasaṁhito, yo cāyaṁ attakilamathānuyogo dukkho anariyo anatthasaṁhito."
+   }
+  },
+  {
+   "form": "anatthasaṁhito",
+   "lookup_key": "anatthasaṃhito",
+   "status": "headword-hit",
+   "headword_ids": [
+    3597
+   ],
+   "grammar": [
+    [
+     "anatthasaṃhita",
+     "adj",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yo cāyaṁ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasaṁhito, yo cāyaṁ attakilamathānuyogo dukkho anariyo anatthasaṁhito."
+   }
+  },
+  {
+   "form": "ante",
+   "lookup_key": "ante",
+   "status": "headword-hit",
+   "headword_ids": [
+    5641,
+    5642,
+    5643,
+    5644,
+    5645,
+    5646,
+    5647,
+    5773,
+    5785,
+    74567,
+    78064
+   ],
+   "grammar": [
+    [
+     "anta",
+     "noun",
+     "masc acc pl"
+    ],
+    [
+     "anta",
+     "noun",
+     "masc loc sg"
+    ],
+    [
+     "anta",
+     "adj",
+     "masc acc pl"
+    ],
+    [
+     "anta",
+     "adj",
+     "nt acc pl"
+    ],
+    [
+     "anta",
+     "adj",
+     "masc loc sg"
+    ],
+    [
+     "anta",
+     "adj",
+     "nt loc sg"
+    ],
+    [
+     "anta",
+     "adj",
+     "fem voc sg"
+    ],
+    [
+     "anta",
+     "noun",
+     "nt acc pl"
+    ],
+    [
+     "anta",
+     "noun",
+     "nt loc sg"
+    ],
+    [
+     "anta",
+     "prep",
+     "masc acc pl"
+    ],
+    [
+     "anta",
+     "prep",
+     "nt acc pl"
+    ],
+    [
+     "anta",
+     "prep",
+     "masc loc sg"
+    ],
+    [
+     "anta",
+     "prep",
+     "nt loc sg"
+    ],
+    [
+     "anta",
+     "prep",
+     "fem voc sg"
+    ],
+    [
+     "anti",
+     "ve",
+     "masc voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+   }
+  },
+  {
+   "form": "antā",
+   "lookup_key": "antā",
+   "status": "headword-hit",
+   "headword_ids": [
+    5641,
+    5642,
+    5643,
+    5644,
+    5645,
+    5646,
+    5647,
+    74567,
+    78064
+   ],
+   "grammar": [
+    [
+     "anta",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "anta",
+     "noun",
+     "masc instr sg"
+    ],
+    [
+     "anta",
+     "noun",
+     "masc abl sg"
+    ],
+    [
+     "anta",
+     "noun",
+     "masc voc sg"
+    ],
+    [
+     "anta",
+     "noun",
+     "masc voc pl"
+    ],
+    [
+     "anta",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "anta",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "anta",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "anta",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "anta",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "anta",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "anta",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "anta",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "anta",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "anta",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "anta",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "anta",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "anta",
+     "adj",
+     "nt voc sg"
+    ],
+    [
+     "anta",
+     "noun",
+     "nt nom pl"
+    ],
+    [
+     "anta",
+     "noun",
+     "nt instr sg"
+    ],
+    [
+     "anta",
+     "noun",
+     "nt abl sg"
+    ],
+    [
+     "anta",
+     "noun",
+     "nt voc sg"
+    ],
+    [
+     "anta",
+     "noun",
+     "nt voc pl"
+    ],
+    [
+     "anta",
+     "prep",
+     "masc nom pl"
+    ],
+    [
+     "anta",
+     "prep",
+     "fem nom sg"
+    ],
+    [
+     "anta",
+     "prep",
+     "fem nom pl"
+    ],
+    [
+     "anta",
+     "prep",
+     "nt nom pl"
+    ],
+    [
+     "anta",
+     "prep",
+     "fem acc pl"
+    ],
+    [
+     "anta",
+     "prep",
+     "masc instr sg"
+    ],
+    [
+     "anta",
+     "prep",
+     "nt instr sg"
+    ],
+    [
+     "anta",
+     "prep",
+     "masc abl sg"
+    ],
+    [
+     "anta",
+     "prep",
+     "nt abl sg"
+    ],
+    [
+     "anta",
+     "prep",
+     "masc voc sg"
+    ],
+    [
+     "anta",
+     "prep",
+     "masc voc pl"
+    ],
+    [
+     "anta",
+     "prep",
+     "fem voc pl"
+    ],
+    [
+     "anta",
+     "prep",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“Dveme, bhikkhave, antā pabbajitena na sevitabbā."
+   }
+  },
+  {
+   "form": "anupagamma",
+   "lookup_key": "anupagamma",
+   "status": "headword-hit",
+   "headword_ids": [
+    4635,
+    4636
+   ],
+   "grammar": [],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+   }
+  },
+  {
+   "form": "anuttaraṁ",
+   "lookup_key": "anuttaraṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    4524
+   ],
+   "grammar": [
+    [
+     "anuttara",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "anuttara",
+     "adj",
+     "masc acc sg"
+    ],
+    [
+     "anuttara",
+     "adj",
+     "fem acc sg"
+    ],
+    [
+     "anuttara",
+     "adj",
+     "nt acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 4,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "anālayo",
+   "lookup_key": "anālayo",
+   "status": "headword-hit",
+   "headword_ids": [
+    4036,
+    4037
+   ],
+   "grammar": [
+    [
+     "anālaya",
+     "noun",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "yo tassāyeva taṇhāya asesavirāganirodho cāgo paṭinissaggo mutti anālayo."
+   }
+  },
+  {
+   "form": "appamāṇo",
+   "lookup_key": "appamāṇo",
+   "status": "headword-hit",
+   "headword_ids": [
+    6971,
+    73367
+   ],
+   "grammar": [
+    [
+     "appamāṇa",
+     "adj",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayañca dasasahassilokadhātu saṅkampi sampakampi sampavedhi, appamāṇo ca uḷāro obhāso loke pāturahosi atikkamma devānaṁ devānubhāvanti."
+   }
+  },
+  {
+   "form": "appaṭivattiyaṁ",
+   "lookup_key": "appaṭivattiyaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    6858
+   ],
+   "grammar": [
+    [
+     "appaṭivattiya",
+     "ptp",
+     "nt nom sg"
+    ],
+    [
+     "appaṭivattiya",
+     "ptp",
+     "masc acc sg"
+    ],
+    [
+     "appaṭivattiya",
+     "ptp",
+     "fem acc sg"
+    ],
+    [
+     "appaṭivattiya",
+     "ptp",
+     "nt acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+   }
+  },
+  {
+   "form": "appiyehi",
+   "lookup_key": "appiyehi",
+   "status": "headword-hit",
+   "headword_ids": [
+    7110,
+    7111,
+    7112
+   ],
+   "grammar": [
+    [
+     "appiya",
+     "adj",
+     "masc instr pl"
+    ],
+    [
+     "appiya",
+     "adj",
+     "nt instr pl"
+    ],
+    [
+     "appiya",
+     "adj",
+     "masc abl pl"
+    ],
+    [
+     "appiya",
+     "adj",
+     "nt abl pl"
+    ],
+    [
+     "appiya",
+     "noun",
+     "masc instr pl"
+    ],
+    [
+     "appiya",
+     "noun",
+     "masc abl pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—saṅkhittena pañcupādānakkhandhā dukkhā."
+   }
+  },
+  {
+   "form": "ariyasaccan’ti",
+   "lookup_key": "ariyasaccanti",
+   "status": "headword-hit",
+   "headword_ids": [
+    9019
+   ],
+   "grammar": [],
+   "splits": [
+    "ariyasaccaṃ + iti"
+   ],
+   "occurrences": 4,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Idaṁ dukkhaṁ ariyasaccan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+   }
+  },
+  {
+   "form": "ariyasaccaṁ",
+   "lookup_key": "ariyasaccaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    9019
+   ],
+   "grammar": [
+    [
+     "ariyasacca",
+     "noun",
+     "nt nom sg"
+    ],
+    [
+     "ariyasacca",
+     "noun",
+     "nt acc sg"
+    ],
+    [
+     "ariyasacca",
+     "noun",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 12,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Idaṁ kho pana, bhikkhave, dukkhaṁ ariyasaccaṁ"
+   }
+  },
+  {
+   "form": "ariyasaccesu",
+   "lookup_key": "ariyasaccesu",
+   "status": "headword-hit",
+   "headword_ids": [
+    9019
+   ],
+   "grammar": [
+    [
+     "ariyasacca",
+     "noun",
+     "nt loc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "ariyo",
+   "lookup_key": "ariyo",
+   "status": "headword-hit",
+   "headword_ids": [
+    8972,
+    8973,
+    8974,
+    8975,
+    8976,
+    8977
+   ],
+   "grammar": [
+    [
+     "ariya",
+     "adj",
+     "masc nom sg"
+    ],
+    [
+     "ariya",
+     "noun",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṁ"
+   }
+  },
+  {
+   "form": "asesavirāganirodho",
+   "lookup_key": "asesavirāganirodho",
+   "status": "headword-hit",
+   "headword_ids": [
+    9875
+   ],
+   "grammar": [
+    [
+     "asesavirāganirodha",
+     "noun",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "yo tassāyeva taṇhāya asesavirāganirodho cāgo paṭinissaggo mutti anālayo."
+   }
+  },
+  {
+   "form": "Atha",
+   "lookup_key": "atha",
+   "status": "headword-hit",
+   "headword_ids": [
+    2794,
+    2795
+   ],
+   "grammar": [],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Atha kho bhagavā imaṁ udānaṁ udānesi:"
+   }
+  },
+  {
+   "form": "athāhaṁ",
+   "lookup_key": "athāhaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    2816
+   ],
+   "grammar": [],
+   "splits": [
+    "atha + ahaṃ"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yato ca kho me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ suvisuddhaṁ ahosi, athāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "atikkamma",
+   "lookup_key": "atikkamma",
+   "status": "headword-hit",
+   "headword_ids": [
+    2082,
+    2083
+   ],
+   "grammar": [],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayañca dasasahassilokadhātu saṅkampi sampakampi sampavedhi, appamāṇo ca uḷāro obhāso loke pāturahosi atikkamma devānaṁ devānubhāvanti."
+   }
+  },
+  {
+   "form": "attakilamathānuyogo",
+   "lookup_key": "attakilamathānuyogo",
+   "status": "headword-hit",
+   "headword_ids": [
+    2448
+   ],
+   "grammar": [
+    [
+     "attakilamathānuyoga",
+     "noun",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yo cāyaṁ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasaṁhito, yo cāyaṁ attakilamathānuyogo dukkho anariyo anatthasaṁhito."
+   }
+  },
+  {
+   "form": "Attamanā",
+   "lookup_key": "attamanā",
+   "status": "headword-hit",
+   "headword_ids": [
+    2524
+   ],
+   "grammar": [
+    [
+     "attamana",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "attamana",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "attamana",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "attamana",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "attamana",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "attamana",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "attamana",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "attamana",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "attamana",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "attamana",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "attamana",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "attamana",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "attamana",
+     "adj",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Attamanā pañcavaggiyā bhikkhū bhagavato bhāsitaṁ abhinandunti."
+   }
+  },
+  {
+   "form": "ayamantimā",
+   "lookup_key": "ayamantimā",
+   "status": "headword-hit",
+   "headword_ids": [
+    8738
+   ],
+   "grammar": [],
+   "splits": [
+    "ayaṃ + antimā"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘akuppā me vimutti, ayamantimā jāti, natthi dāni punabbhavo’”ti."
+   }
+  },
+  {
+   "form": "Ayameva",
+   "lookup_key": "ayameva",
+   "status": "headword-hit",
+   "headword_ids": [
+    8709,
+    8710,
+    8711,
+    8712,
+    8713,
+    8750,
+    8753,
+    8757,
+    13779
+   ],
+   "grammar": [],
+   "splits": [
+    "ayaṃ + eva"
+   ],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṁ"
+   }
+  },
+  {
+   "form": "Ayañca",
+   "lookup_key": "ayañca",
+   "status": "headword-hit",
+   "headword_ids": [
+    8709,
+    8710,
+    8711,
+    8712,
+    8713,
+    8723,
+    8753,
+    8757,
+    13779
+   ],
+   "grammar": [],
+   "splits": [
+    "ayaṃ + ca"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayañca dasasahassilokadhātu saṅkampi sampakampi sampavedhi, appamāṇo ca uḷāro obhāso loke pāturahosi atikkamma devānaṁ devānubhāvanti."
+   }
+  },
+  {
+   "form": "Ayaṁ",
+   "lookup_key": "ayaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    8709,
+    8710,
+    8711,
+    8712,
+    8713,
+    8753,
+    8757,
+    13779
+   ],
+   "grammar": [
+    [
+     "aya",
+     "noun",
+     "masc acc sg"
+    ],
+    [
+     "aya",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "aya",
+     "adj",
+     "masc acc sg"
+    ],
+    [
+     "aya",
+     "adj",
+     "fem acc sg"
+    ],
+    [
+     "aya",
+     "adj",
+     "nt acc sg"
+    ],
+    [
+     "aya",
+     "noun",
+     "nt nom sg"
+    ],
+    [
+     "aya",
+     "noun",
+     "nt acc sg"
+    ],
+    [
+     "aya",
+     "noun",
+     "nt voc sg"
+    ],
+    [
+     "ayas",
+     "noun",
+     "masc acc sg"
+    ],
+    [
+     "ima",
+     "pron",
+     "masc nom sg"
+    ],
+    [
+     "ima",
+     "pron",
+     "fem nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayaṁ kho sā, bhikkhave, majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+   }
+  },
+  {
+   "form": "aññāsi",
+   "lookup_key": "aññāsi",
+   "status": "headword-hit",
+   "headword_ids": [
+    1631,
+    1646
+   ],
+   "grammar": [
+    [
+     "aññāti",
+     "verb",
+     "pr 2nd sg"
+    ],
+    [
+     "aññāsi",
+     "verb",
+     "aor 3rd sg"
+    ],
+    [
+     "aññāsi",
+     "verb",
+     "aor 2nd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“aññāsi vata bho, koṇḍañño, aññāsi vata bho, koṇḍañño”ti."
+   }
+  },
+  {
+   "form": "aññāsikoṇḍañño",
+   "lookup_key": "aññāsikoṇḍañño",
+   "status": "headword-hit",
+   "headword_ids": [
+    1647
+   ],
+   "grammar": [
+    [
+     "aññāsikoṇḍañña",
+     "noun",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Iti hidaṁ āyasmato koṇḍaññassa “aññāsikoṇḍañño” tveva nāmaṁ ahosīti."
+   }
+  },
+  {
+   "form": "aṭṭhaṅgiko",
+   "lookup_key": "aṭṭhaṅgiko",
+   "status": "headword-hit",
+   "headword_ids": [
+    1747
+   ],
+   "grammar": [
+    [
+     "aṭṭhaṅgika",
+     "adj",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṁ"
+   }
+  },
+  {
+   "form": "bhagavato",
+   "lookup_key": "bhagavato",
+   "status": "headword-hit",
+   "headword_ids": [
+    49136,
+    49137,
+    49138,
+    49139,
+    49140
+   ],
+   "grammar": [
+    [
+     "bhagavant",
+     "noun",
+     "masc dat sg"
+    ],
+    [
+     "bhagavant",
+     "noun",
+     "masc abl sg"
+    ],
+    [
+     "bhagavant",
+     "noun",
+     "masc gen sg"
+    ],
+    [
+     "bhagavant",
+     "adj",
+     "masc dat sg"
+    ],
+    [
+     "bhagavant",
+     "adj",
+     "nt dat sg"
+    ],
+    [
+     "bhagavant",
+     "adj",
+     "masc gen sg"
+    ],
+    [
+     "bhagavant",
+     "adj",
+     "nt gen sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Attamanā pañcavaggiyā bhikkhū bhagavato bhāsitaṁ abhinandunti."
+   }
+  },
+  {
+   "form": "bhagavatā",
+   "lookup_key": "bhagavatā",
+   "status": "headword-hit",
+   "headword_ids": [
+    49133,
+    49139,
+    49140
+   ],
+   "grammar": [
+    [
+     "bhagavant",
+     "noun",
+     "masc instr sg"
+    ],
+    [
+     "bhagavant",
+     "noun",
+     "masc abl sg"
+    ],
+    [
+     "bhagavant",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "bhagavant",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "bhagavant",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "bhagavant",
+     "adj",
+     "nt abl sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Pavattite ca pana bhagavatā dhammacakke bhummā devā saddamanussāvesuṁ:"
+   }
+  },
+  {
+   "form": "bhagavā",
+   "lookup_key": "bhagavā",
+   "status": "headword-hit",
+   "headword_ids": [
+    49139,
+    49140,
+    49147
+   ],
+   "grammar": [
+    [
+     "bhagavant",
+     "noun",
+     "masc nom sg"
+    ],
+    [
+     "bhagavant",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "bhagavant",
+     "noun",
+     "masc voc sg"
+    ],
+    [
+     "bhagavant",
+     "adj",
+     "masc nom sg"
+    ],
+    [
+     "bhagavant",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "bhagavant",
+     "adj",
+     "masc voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 4,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ekaṁ samayaṁ bhagavā bārāṇasiyaṁ viharati isipatane migadāye."
+   }
+  },
+  {
+   "form": "bhavataṇhā",
+   "lookup_key": "bhavataṇhā",
+   "status": "headword-hit",
+   "headword_ids": [
+    49531
+   ],
+   "grammar": [
+    [
+     "bhavataṇhā",
+     "noun",
+     "fem nom sg"
+    ],
+    [
+     "bhavataṇhā",
+     "noun",
+     "fem nom pl"
+    ],
+    [
+     "bhavataṇhā",
+     "noun",
+     "fem acc pl"
+    ],
+    [
+     "bhavataṇhā",
+     "noun",
+     "fem instr sg"
+    ],
+    [
+     "bhavataṇhā",
+     "noun",
+     "fem voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "kāmataṇhā, bhavataṇhā, vibhavataṇhā."
+   }
+  },
+  {
+   "form": "bhaññamāne",
+   "lookup_key": "bhaññamāne",
+   "status": "headword-hit",
+   "headword_ids": [
+    49213,
+    49214
+   ],
+   "grammar": [
+    [
+     "bhaññamāna",
+     "prp",
+     "masc acc pl"
+    ],
+    [
+     "bhaññamāna",
+     "prp",
+     "nt acc pl"
+    ],
+    [
+     "bhaññamāna",
+     "prp",
+     "masc loc sg"
+    ],
+    [
+     "bhaññamāna",
+     "prp",
+     "nt loc sg"
+    ],
+    [
+     "bhaññamāna",
+     "prp",
+     "fem voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Imasmiñca pana veyyākaraṇasmiṁ bhaññamāne āyasmato koṇḍaññassa virajaṁ vītamalaṁ dhammacakkhuṁ udapādi:"
+   }
+  },
+  {
+   "form": "bhikkhave",
+   "lookup_key": "bhikkhave",
+   "status": "headword-hit",
+   "headword_ids": [
+    49868,
+    49885
+   ],
+   "grammar": [
+    [
+     "bhikkhu",
+     "noun",
+     "masc voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 24,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“Dveme, bhikkhave, antā pabbajitena na sevitabbā."
+   }
+  },
+  {
+   "form": "bhikkhū",
+   "lookup_key": "bhikkhū",
+   "status": "headword-hit",
+   "headword_ids": [
+    49882,
+    49885
+   ],
+   "grammar": [
+    [
+     "bhikkhi",
+     "verb",
+     "reflx aor 3rd pl"
+    ],
+    [
+     "bhikkhu",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "bhikkhu",
+     "noun",
+     "masc acc pl"
+    ],
+    [
+     "bhikkhu",
+     "noun",
+     "masc voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Tatra kho bhagavā pañcavaggiye bhikkhū āmantesi:"
+   }
+  },
+  {
+   "form": "bho",
+   "lookup_key": "bho",
+   "status": "headword-hit",
+   "headword_ids": [
+    49552,
+    50331
+   ],
+   "grammar": [
+    [
+     "bhavant",
+     "noun",
+     "masc nom sg"
+    ],
+    [
+     "bhavant",
+     "noun",
+     "masc voc sg"
+    ],
+    [
+     "bhavant",
+     "noun",
+     "masc voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“aññāsi vata bho, koṇḍañño, aññāsi vata bho, koṇḍañño”ti."
+   }
+  },
+  {
+   "form": "bhummā",
+   "lookup_key": "bhummā",
+   "status": "headword-hit",
+   "headword_ids": [
+    50116,
+    50117,
+    50118,
+    50119,
+    75093
+   ],
+   "grammar": [
+    [
+     "bhumma",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "nt voc sg"
+    ],
+    [
+     "bhumma",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "bhumma",
+     "noun",
+     "masc instr sg"
+    ],
+    [
+     "bhumma",
+     "noun",
+     "masc abl sg"
+    ],
+    [
+     "bhumma",
+     "noun",
+     "masc voc sg"
+    ],
+    [
+     "bhumma",
+     "noun",
+     "masc voc pl"
+    ],
+    [
+     "bhumma",
+     "noun",
+     "nt nom pl"
+    ],
+    [
+     "bhumma",
+     "noun",
+     "nt instr sg"
+    ],
+    [
+     "bhumma",
+     "noun",
+     "nt abl sg"
+    ],
+    [
+     "bhumma",
+     "noun",
+     "nt voc sg"
+    ],
+    [
+     "bhumma",
+     "noun",
+     "nt voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Pavattite ca pana bhagavatā dhammacakke bhummā devā saddamanussāvesuṁ:"
+   }
+  },
+  {
+   "form": "Bhummānaṁ",
+   "lookup_key": "bhummānaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    50116,
+    50117,
+    50118,
+    50119,
+    75093
+   ],
+   "grammar": [
+    [
+     "bhumma",
+     "adj",
+     "masc dat pl"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "fem dat pl"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "nt dat pl"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "masc gen pl"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "fem gen pl"
+    ],
+    [
+     "bhumma",
+     "adj",
+     "nt gen pl"
+    ],
+    [
+     "bhumma",
+     "noun",
+     "masc dat pl"
+    ],
+    [
+     "bhumma",
+     "noun",
+     "masc gen pl"
+    ],
+    [
+     "bhumma",
+     "noun",
+     "nt dat pl"
+    ],
+    [
+     "bhumma",
+     "noun",
+     "nt gen pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Bhummānaṁ devānaṁ saddaṁ sutvā cātumahārājikā devā saddamanussāvesuṁ:"
+   }
+  },
+  {
+   "form": "bhāsitaṁ",
+   "lookup_key": "bhāsitaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    49767,
+    49768,
+    49769,
+    49770
+   ],
+   "grammar": [
+    [
+     "bhāsita",
+     "noun",
+     "nt nom sg"
+    ],
+    [
+     "bhāsita",
+     "noun",
+     "nt acc sg"
+    ],
+    [
+     "bhāsita",
+     "noun",
+     "nt voc sg"
+    ],
+    [
+     "bhāsita",
+     "pp",
+     "nt nom sg"
+    ],
+    [
+     "bhāsita",
+     "pp",
+     "masc acc sg"
+    ],
+    [
+     "bhāsita",
+     "pp",
+     "fem acc sg"
+    ],
+    [
+     "bhāsita",
+     "pp",
+     "nt acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Attamanā pañcavaggiyā bhikkhū bhagavato bhāsitaṁ abhinandunti."
+   }
+  },
+  {
+   "form": "bhāvetabban’ti",
+   "lookup_key": "bhāvetabbanti",
+   "status": "headword-hit",
+   "headword_ids": [
+    49846
+   ],
+   "grammar": [],
+   "splits": [
+    "bhāvetabbaṃ + iti"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Taṁ kho panidaṁ dukkhanirodhagāminī paṭipadā ariyasaccaṁ bhāvetabban’ti me, bhikkhave, pubbe …pe… udapādi."
+   }
+  },
+  {
+   "form": "bhāvitan’ti",
+   "lookup_key": "bhāvitanti",
+   "status": "headword-hit",
+   "headword_ids": [
+    49827,
+    49828,
+    82920
+   ],
+   "grammar": [],
+   "splits": [
+    "bhāvitaṃ + iti"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Taṁ kho panidaṁ dukkhanirodhagāminī paṭipadā ariyasaccaṁ bhāvitan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+   }
+  },
+  {
+   "form": "brahmakāyikā",
+   "lookup_key": "brahmakāyikā",
+   "status": "headword-hit",
+   "headword_ids": [
+    48908
+   ],
+   "grammar": [
+    [
+     "brahmakāyika",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "brahmakāyika",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "brahmakāyika",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "brahmakāyika",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "brahmakāyika",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "brahmakāyika",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "brahmakāyika",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "brahmakāyika",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "brahmakāyika",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "brahmakāyika",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "brahmakāyika",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "brahmakāyika",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "brahmakāyika",
+     "adj",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "brahmakāyikā devā saddamanussāvesuṁ:"
+   }
+  },
+  {
+   "form": "brahmalokā",
+   "lookup_key": "brahmalokā",
+   "status": "headword-hit",
+   "headword_ids": [
+    48995
+   ],
+   "grammar": [
+    [
+     "brahmaloka",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "brahmaloka",
+     "noun",
+     "masc instr sg"
+    ],
+    [
+     "brahmaloka",
+     "noun",
+     "masc abl sg"
+    ],
+    [
+     "brahmaloka",
+     "noun",
+     "masc voc sg"
+    ],
+    [
+     "brahmaloka",
+     "noun",
+     "masc voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Itiha tena khaṇena tena layena tena muhuttena yāva brahmalokā saddo abbhuggacchi."
+   }
+  },
+  {
+   "form": "brahmunā",
+   "lookup_key": "brahmunā",
+   "status": "headword-hit",
+   "headword_ids": [
+    48903,
+    48904,
+    49027,
+    86941
+   ],
+   "grammar": [
+    [
+     "brahma",
+     "noun",
+     "masc instr sg"
+    ],
+    [
+     "brahma",
+     "noun",
+     "masc abl sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+   }
+  },
+  {
+   "form": "brāhmaṇena",
+   "lookup_key": "brāhmaṇena",
+   "status": "headword-hit",
+   "headword_ids": [
+    49033,
+    49034,
+    49035,
+    83367
+   ],
+   "grammar": [
+    [
+     "brāhmaṇa",
+     "noun",
+     "masc instr sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+   }
+  },
+  {
+   "form": "byādhipi",
+   "lookup_key": "byādhipi",
+   "status": "headword-hit",
+   "headword_ids": [
+    48810
+   ],
+   "grammar": [],
+   "splits": [
+    "byādhi + api",
+    "byādhiṃ + api"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—saṅkhittena pañcupādānakkhandhā dukkhā."
+   }
+  },
+  {
+   "form": "bārāṇasiyaṁ",
+   "lookup_key": "bārāṇasiyaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    48268
+   ],
+   "grammar": [
+    [
+     "bārāṇasī",
+     "noun",
+     "fem loc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ekaṁ samayaṁ bhagavā bārāṇasiyaṁ viharati isipatane migadāye."
+   }
+  },
+  {
+   "form": "ca",
+   "lookup_key": "ca",
+   "status": "headword-hit",
+   "headword_ids": [
+    25662,
+    25663,
+    25664,
+    25665,
+    25666
+   ],
+   "grammar": [
+    [
+     "ca",
+     "letter",
+     "masc voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 4,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Katamā ca sā, bhikkhave, majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati?"
+   }
+  },
+  {
+   "form": "cakkhukaraṇī",
+   "lookup_key": "cakkhukaraṇī",
+   "status": "headword-hit",
+   "headword_ids": [
+    25723,
+    25724
+   ],
+   "grammar": [
+    [
+     "cakkhukaraṇa",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "cakkhukaraṇa",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "cakkhukaraṇa",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "cakkhukaraṇa",
+     "adj",
+     "fem voc sg"
+    ],
+    [
+     "cakkhukaraṇa",
+     "adj",
+     "fem voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+   }
+  },
+  {
+   "form": "cakkhuṁ",
+   "lookup_key": "cakkhuṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    25717,
+    25718,
+    25719,
+    25720
+   ],
+   "grammar": [
+    [
+     "cakkhu",
+     "noun",
+     "nt nom sg"
+    ],
+    [
+     "cakkhu",
+     "noun",
+     "nt acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 8,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Idaṁ dukkhaṁ ariyasaccan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+   }
+  },
+  {
+   "form": "catūsu",
+   "lookup_key": "catūsu",
+   "status": "headword-hit",
+   "headword_ids": [
+    25849,
+    26106
+   ],
+   "grammar": [
+    [
+     "catu",
+     "card",
+     "masc loc pl"
+    ],
+    [
+     "catu",
+     "card",
+     "fem loc pl"
+    ],
+    [
+     "catu",
+     "card",
+     "nt loc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "cāgo",
+   "lookup_key": "cāgo",
+   "status": "headword-hit",
+   "headword_ids": [
+    26368,
+    26369
+   ],
+   "grammar": [
+    [
+     "cāga",
+     "noun",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "yo tassāyeva taṇhāya asesavirāganirodho cāgo paṭinissaggo mutti anālayo."
+   }
+  },
+  {
+   "form": "cātumahārājikā",
+   "lookup_key": "cātumahārājikā",
+   "status": "headword-hit",
+   "headword_ids": [
+    26409,
+    26410
+   ],
+   "grammar": [
+    [
+     "cātumahārājika",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "nt voc sg"
+    ],
+    [
+     "cātumahārājika",
+     "noun",
+     "nt nom pl"
+    ],
+    [
+     "cātumahārājika",
+     "noun",
+     "nt instr sg"
+    ],
+    [
+     "cātumahārājika",
+     "noun",
+     "nt abl sg"
+    ],
+    [
+     "cātumahārājika",
+     "noun",
+     "nt voc sg"
+    ],
+    [
+     "cātumahārājika",
+     "noun",
+     "nt voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Bhummānaṁ devānaṁ saddaṁ sutvā cātumahārājikā devā saddamanussāvesuṁ:"
+   }
+  },
+  {
+   "form": "Cātumahārājikānaṁ",
+   "lookup_key": "cātumahārājikānaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    26409,
+    26410
+   ],
+   "grammar": [
+    [
+     "cātumahārājika",
+     "adj",
+     "masc dat pl"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "fem dat pl"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "nt dat pl"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "masc gen pl"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "fem gen pl"
+    ],
+    [
+     "cātumahārājika",
+     "adj",
+     "nt gen pl"
+    ],
+    [
+     "cātumahārājika",
+     "noun",
+     "nt dat pl"
+    ],
+    [
+     "cātumahārājika",
+     "noun",
+     "nt gen pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Cātumahārājikānaṁ devānaṁ saddaṁ sutvā tāvatiṁsā devā …pe…"
+   }
+  },
+  {
+   "form": "cāyaṁ",
+   "lookup_key": "cāyaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    26454
+   ],
+   "grammar": [],
+   "splits": [
+    "ca + ayaṃ"
+   ],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yo cāyaṁ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasaṁhito, yo cāyaṁ attakilamathānuyogo dukkho anariyo anatthasaṁhito."
+   }
+  },
+  {
+   "form": "dasasahassilokadhātu",
+   "lookup_key": "dasasahassilokadhātu",
+   "status": "headword-hit",
+   "headword_ids": [
+    32054
+   ],
+   "grammar": [
+    [
+     "dasasahassilokadhātu",
+     "noun",
+     "fem nom sg"
+    ],
+    [
+     "dasasahassilokadhātu",
+     "noun",
+     "fem voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayañca dasasahassilokadhātu saṅkampi sampakampi sampavedhi, appamāṇo ca uḷāro obhāso loke pāturahosi atikkamma devānaṁ devānubhāvanti."
+   }
+  },
+  {
+   "form": "dassanaṁ",
+   "lookup_key": "dassanaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    32106,
+    32107,
+    32108,
+    32109,
+    32110,
+    76117,
+    78294
+   ],
+   "grammar": [
+    [
+     "dassana",
+     "noun",
+     "nt nom sg"
+    ],
+    [
+     "dassana",
+     "noun",
+     "nt acc sg"
+    ],
+    [
+     "dassana",
+     "noun",
+     "nt voc sg"
+    ],
+    [
+     "dassana",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "dassana",
+     "adj",
+     "masc acc sg"
+    ],
+    [
+     "dassana",
+     "adj",
+     "fem acc sg"
+    ],
+    [
+     "dassana",
+     "adj",
+     "nt acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ñāṇañca pana me dassanaṁ udapādi:"
+   }
+  },
+  {
+   "form": "devena",
+   "lookup_key": "devena",
+   "status": "headword-hit",
+   "headword_ids": [
+    34018,
+    34019,
+    34020,
+    34021
+   ],
+   "grammar": [
+    [
+     "deva",
+     "noun",
+     "masc instr sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+   }
+  },
+  {
+   "form": "devā",
+   "lookup_key": "devā",
+   "status": "headword-hit",
+   "headword_ids": [
+    34018,
+    34019,
+    34020,
+    34021
+   ],
+   "grammar": [
+    [
+     "deva",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "deva",
+     "noun",
+     "masc instr sg"
+    ],
+    [
+     "deva",
+     "noun",
+     "masc abl sg"
+    ],
+    [
+     "deva",
+     "noun",
+     "masc voc sg"
+    ],
+    [
+     "deva",
+     "noun",
+     "masc voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 8,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Pavattite ca pana bhagavatā dhammacakke bhummā devā saddamanussāvesuṁ:"
+   }
+  },
+  {
+   "form": "devānaṁ",
+   "lookup_key": "devānaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    34018,
+    34019,
+    34020,
+    34021
+   ],
+   "grammar": [
+    [
+     "deva",
+     "noun",
+     "masc dat pl"
+    ],
+    [
+     "deva",
+     "noun",
+     "masc gen pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Bhummānaṁ devānaṁ saddaṁ sutvā cātumahārājikā devā saddamanussāvesuṁ:"
+   }
+  },
+  {
+   "form": "devānubhāvanti",
+   "lookup_key": "devānubhāvanti",
+   "status": "headword-hit",
+   "headword_ids": [
+    34149
+   ],
+   "grammar": [],
+   "splits": [
+    "devānubhāvaṃ + iti"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayañca dasasahassilokadhātu saṅkampi sampakampi sampavedhi, appamāṇo ca uḷāro obhāso loke pāturahosi atikkamma devānaṁ devānubhāvanti."
+   }
+  },
+  {
+   "form": "dhammacakkaṁ",
+   "lookup_key": "dhammacakkaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    34677
+   ],
+   "grammar": [
+    [
+     "dhammacakka",
+     "noun",
+     "nt nom sg"
+    ],
+    [
+     "dhammacakka",
+     "noun",
+     "nt acc sg"
+    ],
+    [
+     "dhammacakka",
+     "noun",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+   }
+  },
+  {
+   "form": "dhammacakke",
+   "lookup_key": "dhammacakke",
+   "status": "headword-hit",
+   "headword_ids": [
+    34677
+   ],
+   "grammar": [
+    [
+     "dhammacakka",
+     "noun",
+     "nt acc pl"
+    ],
+    [
+     "dhammacakka",
+     "noun",
+     "nt loc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Pavattite ca pana bhagavatā dhammacakke bhummā devā saddamanussāvesuṁ:"
+   }
+  },
+  {
+   "form": "dhammacakkhuṁ",
+   "lookup_key": "dhammacakkhuṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    34681
+   ],
+   "grammar": [
+    [
+     "dhammacakkhu",
+     "noun",
+     "nt nom sg"
+    ],
+    [
+     "dhammacakkhu",
+     "noun",
+     "nt acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Imasmiñca pana veyyākaraṇasmiṁ bhaññamāne āyasmato koṇḍaññassa virajaṁ vītamalaṁ dhammacakkhuṁ udapādi:"
+   }
+  },
+  {
+   "form": "dhammesu",
+   "lookup_key": "dhammesu",
+   "status": "headword-hit",
+   "headword_ids": [
+    34626,
+    34627,
+    34628,
+    34629,
+    34630,
+    34631,
+    34632,
+    34633,
+    34634,
+    34635,
+    34636,
+    34637,
+    34638,
+    34639,
+    34640,
+    34641
+   ],
+   "grammar": [
+    [
+     "dhamma",
+     "noun",
+     "masc loc pl"
+    ],
+    [
+     "dhamma",
+     "adj",
+     "masc loc pl"
+    ],
+    [
+     "dhamma",
+     "adj",
+     "nt loc pl"
+    ],
+    [
+     "dhamma",
+     "noun",
+     "nt loc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 8,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Idaṁ dukkhaṁ ariyasaccan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+   }
+  },
+  {
+   "form": "dukkhanirodhagāminī",
+   "lookup_key": "dukkhanirodhagāminī",
+   "status": "headword-hit",
+   "headword_ids": [
+    32908
+   ],
+   "grammar": [
+    [
+     "dukkhanirodhagāmī",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "dukkhanirodhagāmī",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "dukkhanirodhagāmī",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "dukkhanirodhagāmī",
+     "adj",
+     "fem voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 4,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Idaṁ kho pana, bhikkhave, dukkhanirodhagāminī paṭipadā ariyasaccaṁ"
+   }
+  },
+  {
+   "form": "dukkhanirodhaṁ",
+   "lookup_key": "dukkhanirodhaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    32904
+   ],
+   "grammar": [
+    [
+     "dukkhanirodha",
+     "noun",
+     "masc acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 4,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Idaṁ kho pana, bhikkhave, dukkhanirodhaṁ ariyasaccaṁ"
+   }
+  },
+  {
+   "form": "dukkhasamudayaṁ",
+   "lookup_key": "dukkhasamudayaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    32949
+   ],
+   "grammar": [
+    [
+     "dukkhasamudaya",
+     "noun",
+     "masc acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 4,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Idaṁ kho pana, bhikkhave, dukkhasamudayaṁ ariyasaccaṁ"
+   }
+  },
+  {
+   "form": "dukkhaṁ",
+   "lookup_key": "dukkhaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    32875,
+    32876,
+    32877,
+    32878,
+    32985
+   ],
+   "grammar": [
+    [
+     "dukkha",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "dukkha",
+     "adj",
+     "masc acc sg"
+    ],
+    [
+     "dukkha",
+     "adj",
+     "fem acc sg"
+    ],
+    [
+     "dukkha",
+     "adj",
+     "nt acc sg"
+    ],
+    [
+     "dukkha",
+     "noun",
+     "nt nom sg"
+    ],
+    [
+     "dukkha",
+     "noun",
+     "nt acc sg"
+    ],
+    [
+     "dukkha",
+     "noun",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 6,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Idaṁ kho pana, bhikkhave, dukkhaṁ ariyasaccaṁ"
+   }
+  },
+  {
+   "form": "dukkho",
+   "lookup_key": "dukkho",
+   "status": "headword-hit",
+   "headword_ids": [
+    32875,
+    32876
+   ],
+   "grammar": [
+    [
+     "dukkha",
+     "adj",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 4,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yo cāyaṁ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasaṁhito, yo cāyaṁ attakilamathānuyogo dukkho anariyo anatthasaṁhito."
+   }
+  },
+  {
+   "form": "dukkhā",
+   "lookup_key": "dukkhā",
+   "status": "headword-hit",
+   "headword_ids": [
+    32875,
+    32876,
+    32877,
+    32878
+   ],
+   "grammar": [
+    [
+     "dukkha",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "dukkha",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "dukkha",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "dukkha",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "dukkha",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "dukkha",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "dukkha",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "dukkha",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "dukkha",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "dukkha",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "dukkha",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "dukkha",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "dukkha",
+     "adj",
+     "nt voc sg"
+    ],
+    [
+     "dukkha",
+     "noun",
+     "nt nom pl"
+    ],
+    [
+     "dukkha",
+     "noun",
+     "nt abl sg"
+    ],
+    [
+     "dukkha",
+     "noun",
+     "nt voc sg"
+    ],
+    [
+     "dukkha",
+     "noun",
+     "nt voc pl"
+    ],
+    [
+     "dukkha",
+     "noun",
+     "nt instr sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—saṅkhittena pañcupādānakkhandhā dukkhā."
+   }
+  },
+  {
+   "form": "dve",
+   "lookup_key": "dve",
+   "status": "headword-hit",
+   "headword_ids": [
+    34379,
+    34459,
+    34460
+   ],
+   "grammar": [
+    [
+     "dvi",
+     "card",
+     "x nom pl"
+    ],
+    [
+     "dvi",
+     "card",
+     "x acc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Katame dve?"
+   }
+  },
+  {
+   "form": "Dveme",
+   "lookup_key": "dveme",
+   "status": "headword-hit",
+   "headword_ids": [
+    34490
+   ],
+   "grammar": [],
+   "splits": [
+    "dve + ime"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“Dveme, bhikkhave, antā pabbajitena na sevitabbā."
+   }
+  },
+  {
+   "form": "dvādasākāraṁ",
+   "lookup_key": "dvādasākāraṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    34341
+   ],
+   "grammar": [
+    [
+     "dvādasākāra",
+     "noun",
+     "masc acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "dāni",
+   "lookup_key": "dāni",
+   "status": "headword-hit",
+   "headword_ids": [
+    31673,
+    32290
+   ],
+   "grammar": [
+    [
+     "da",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "da",
+     "adj",
+     "nt acc pl"
+    ],
+    [
+     "da",
+     "adj",
+     "nt voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘akuppā me vimutti, ayamantimā jāti, natthi dāni punabbhavo’”ti."
+   }
+  },
+  {
+   "form": "Ekaṁ",
+   "lookup_key": "ekaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    17376,
+    17377,
+    17378,
+    17379,
+    17380,
+    17381
+   ],
+   "grammar": [
+    [
+     "eka",
+     "card",
+     "nt nom sg"
+    ],
+    [
+     "eka",
+     "card",
+     "masc acc sg"
+    ],
+    [
+     "eka",
+     "card",
+     "fem acc sg"
+    ],
+    [
+     "eka",
+     "card",
+     "nt acc sg"
+    ],
+    [
+     "eka",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "eka",
+     "adj",
+     "masc acc sg"
+    ],
+    [
+     "eka",
+     "adj",
+     "fem acc sg"
+    ],
+    [
+     "eka",
+     "adj",
+     "nt acc sg"
+    ],
+    [
+     "eka",
+     "noun",
+     "nt nom sg"
+    ],
+    [
+     "eka",
+     "noun",
+     "nt acc sg"
+    ],
+    [
+     "eka",
+     "noun",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ekaṁ samayaṁ bhagavā bārāṇasiyaṁ viharati isipatane migadāye."
+   }
+  },
+  {
+   "form": "etaṁ",
+   "lookup_key": "etaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    17847,
+    17896,
+    17897,
+    17914,
+    17915,
+    17970,
+    80558
+   ],
+   "grammar": [
+    [
+     "eta",
+     "pron",
+     "nt nom sg"
+    ],
+    [
+     "eta",
+     "pron",
+     "masc acc sg"
+    ],
+    [
+     "eta",
+     "pron",
+     "fem acc sg"
+    ],
+    [
+     "eta",
+     "pron",
+     "nt acc sg"
+    ],
+    [
+     "eti",
+     "verb",
+     "reflx imp 3rd sg"
+    ],
+    [
+     "enta",
+     "prp",
+     "masc dat pl"
+    ],
+    [
+     "enta",
+     "prp",
+     "nt dat pl"
+    ],
+    [
+     "enta",
+     "prp",
+     "masc gen pl"
+    ],
+    [
+     "enta",
+     "prp",
+     "nt gen pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+   }
+  },
+  {
+   "form": "Ete",
+   "lookup_key": "ete",
+   "status": "headword-hit",
+   "headword_ids": [
+    17847,
+    17914,
+    17915,
+    17919,
+    17920,
+    80558
+   ],
+   "grammar": [
+    [
+     "eta",
+     "pron",
+     "masc nom pl"
+    ],
+    [
+     "eta",
+     "pron",
+     "nt nom pl"
+    ],
+    [
+     "eta",
+     "pron",
+     "masc acc pl"
+    ],
+    [
+     "eta",
+     "pron",
+     "nt acc pl"
+    ],
+    [
+     "eti",
+     "verb",
+     "reflx pr 3rd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+   }
+  },
+  {
+   "form": "evaṁ",
+   "lookup_key": "evaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    18134,
+    18135
+   ],
+   "grammar": [],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "gammo",
+   "lookup_key": "gammo",
+   "status": "headword-hit",
+   "headword_ids": [
+    24471,
+    24472
+   ],
+   "grammar": [
+    [
+     "gamma",
+     "adj",
+     "masc nom sg"
+    ],
+    [
+     "gamma",
+     "ptp",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yo cāyaṁ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasaṁhito, yo cāyaṁ attakilamathānuyogo dukkho anariyo anatthasaṁhito."
+   }
+  },
+  {
+   "form": "hidaṁ",
+   "lookup_key": "hidaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    71240
+   ],
+   "grammar": [],
+   "splits": [
+    "hi + idaṃ"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Iti hidaṁ āyasmato koṇḍaññassa “aññāsikoṇḍañño” tveva nāmaṁ ahosīti."
+   }
+  },
+  {
+   "form": "hīno",
+   "lookup_key": "hīno",
+   "status": "headword-hit",
+   "headword_ids": [
+    71324,
+    71325,
+    71326,
+    78106,
+    78509
+   ],
+   "grammar": [
+    [
+     "hīna",
+     "pp",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yo cāyaṁ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasaṁhito, yo cāyaṁ attakilamathānuyogo dukkho anariyo anatthasaṁhito."
+   }
+  },
+  {
+   "form": "Idamavoca",
+   "lookup_key": "idamavoca",
+   "status": "headword-hit",
+   "headword_ids": [
+    13619
+   ],
+   "grammar": [],
+   "splits": [
+    "idaṃ + avoca"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Idamavoca bhagavā."
+   }
+  },
+  {
+   "form": "Idaṁ",
+   "lookup_key": "idaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    13628,
+    13629,
+    13779,
+    74149
+   ],
+   "grammar": [
+    [
+     "ima",
+     "pron",
+     "nt nom sg"
+    ],
+    [
+     "ima",
+     "pron",
+     "nt acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 8,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Idaṁ kho pana, bhikkhave, dukkhaṁ ariyasaccaṁ"
+   }
+  },
+  {
+   "form": "Imasmiñca",
+   "lookup_key": "imasmiñca",
+   "status": "headword-hit",
+   "headword_ids": [
+    13779,
+    13788,
+    13791,
+    13792,
+    80522
+   ],
+   "grammar": [],
+   "splits": [
+    "imasmiṃ + ca"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Imasmiñca pana veyyākaraṇasmiṁ bhaññamāne āyasmato koṇḍaññassa virajaṁ vītamalaṁ dhammacakkhuṁ udapādi:"
+   }
+  },
+  {
+   "form": "imaṁ",
+   "lookup_key": "imaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    13779,
+    13798
+   ],
+   "grammar": [
+    [
+     "ima",
+     "pron",
+     "nt nom sg"
+    ],
+    [
+     "ima",
+     "pron",
+     "masc acc sg"
+    ],
+    [
+     "ima",
+     "pron",
+     "fem acc sg"
+    ],
+    [
+     "ima",
+     "pron",
+     "nt acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Atha kho bhagavā imaṁ udānaṁ udānesi:"
+   }
+  },
+  {
+   "form": "imesu",
+   "lookup_key": "imesu",
+   "status": "headword-hit",
+   "headword_ids": [
+    13779
+   ],
+   "grammar": [
+    [
+     "ima",
+     "pron",
+     "masc loc pl"
+    ],
+    [
+     "ima",
+     "pron",
+     "nt loc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "isipatane",
+   "lookup_key": "isipatane",
+   "status": "headword-hit",
+   "headword_ids": [
+    13866
+   ],
+   "grammar": [
+    [
+     "isipatana",
+     "noun",
+     "nt acc pl"
+    ],
+    [
+     "isipatana",
+     "noun",
+     "nt loc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ekaṁ samayaṁ bhagavā bārāṇasiyaṁ viharati isipatane migadāye."
+   }
+  },
+  {
+   "form": "Iti",
+   "lookup_key": "iti",
+   "status": "headword-hit",
+   "headword_ids": [
+    13466
+   ],
+   "grammar": [],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Iti hidaṁ āyasmato koṇḍaññassa “aññāsikoṇḍañño” tveva nāmaṁ ahosīti."
+   }
+  },
+  {
+   "form": "Itiha",
+   "lookup_key": "itiha",
+   "status": "headword-hit",
+   "headword_ids": [
+    13496,
+    13497,
+    13498
+   ],
+   "grammar": [],
+   "splits": [
+    "iti + ha",
+    "iti + iha"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Itiha tena khaṇena tena layena tena muhuttena yāva brahmalokā saddo abbhuggacchi."
+   }
+  },
+  {
+   "form": "jarāpi",
+   "lookup_key": "jarāpi",
+   "status": "headword-hit",
+   "headword_ids": [
+    28011,
+    28012,
+    28013,
+    28014,
+    28018,
+    28027
+   ],
+   "grammar": [],
+   "splits": [
+    "jara + api",
+    "jaro + api",
+    "jarā + api"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—saṅkhittena pañcupādānakkhandhā dukkhā."
+   }
+  },
+  {
+   "form": "jāti",
+   "lookup_key": "jāti",
+   "status": "headword-hit",
+   "headword_ids": [
+    28209,
+    28210,
+    28211,
+    28212
+   ],
+   "grammar": [
+    [
+     "jāti",
+     "noun",
+     "fem nom sg"
+    ],
+    [
+     "jāti",
+     "noun",
+     "fem voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘akuppā me vimutti, ayamantimā jāti, natthi dāni punabbhavo’”ti."
+   }
+  },
+  {
+   "form": "jātipi",
+   "lookup_key": "jātipi",
+   "status": "headword-hit",
+   "headword_ids": [
+    28209,
+    28210,
+    28211,
+    28212
+   ],
+   "grammar": [],
+   "splits": [
+    "jāti + api"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—saṅkhittena pañcupādānakkhandhā dukkhā."
+   }
+  },
+  {
+   "form": "Katame",
+   "lookup_key": "katame",
+   "status": "headword-hit",
+   "headword_ids": [
+    19645
+   ],
+   "grammar": [
+    [
+     "katama",
+     "interr",
+     "masc nom pl"
+    ],
+    [
+     "katama",
+     "interr",
+     "nt nom pl"
+    ],
+    [
+     "katama",
+     "interr",
+     "masc acc pl"
+    ],
+    [
+     "katama",
+     "interr",
+     "nt acc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Katame dve?"
+   }
+  },
+  {
+   "form": "Katamā",
+   "lookup_key": "katamā",
+   "status": "headword-hit",
+   "headword_ids": [
+    19645
+   ],
+   "grammar": [
+    [
+     "katama",
+     "interr",
+     "fem nom sg"
+    ],
+    [
+     "katama",
+     "interr",
+     "fem nom pl"
+    ],
+    [
+     "katama",
+     "interr",
+     "fem acc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Katamā ca sā, bhikkhave, majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati?"
+   }
+  },
+  {
+   "form": "kenaci",
+   "lookup_key": "kenaci",
+   "status": "headword-hit",
+   "headword_ids": [
+    19253,
+    22834
+   ],
+   "grammar": [
+    [
+     "kaci",
+     "pron",
+     "masc instr sg"
+    ],
+    [
+     "kaci",
+     "pron",
+     "nt instr sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+   }
+  },
+  {
+   "form": "khaṇena",
+   "lookup_key": "khaṇena",
+   "status": "headword-hit",
+   "headword_ids": [
+    23317,
+    23339
+   ],
+   "grammar": [
+    [
+     "khaṇa",
+     "noun",
+     "masc instr sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Itiha tena khaṇena tena layena tena muhuttena yāva brahmalokā saddo abbhuggacchi."
+   }
+  },
+  {
+   "form": "kho",
+   "lookup_key": "kho",
+   "status": "headword-hit",
+   "headword_ids": [
+    23966
+   ],
+   "grammar": [],
+   "splits": [],
+   "occurrences": 17,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Tatra kho bhagavā pañcavaggiye bhikkhū āmantesi:"
+   }
+  },
+  {
+   "form": "kiñci",
+   "lookup_key": "kiñci",
+   "status": "headword-hit",
+   "headword_ids": [
+    19253,
+    21657,
+    21658,
+    21659,
+    21660
+   ],
+   "grammar": [
+    [
+     "kaci",
+     "pron",
+     "nt nom sg"
+    ],
+    [
+     "kaci",
+     "pron",
+     "masc acc sg"
+    ],
+    [
+     "kaci",
+     "pron",
+     "nt acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“yaṁ kiñci samudayadhammaṁ sabbaṁ taṁ nirodhadhamman”ti."
+   }
+  },
+  {
+   "form": "koṇḍaññassa",
+   "lookup_key": "koṇḍaññassa",
+   "status": "headword-hit",
+   "headword_ids": [
+    23035,
+    23036,
+    78810
+   ],
+   "grammar": [
+    [
+     "koṇḍañña",
+     "noun",
+     "masc dat sg"
+    ],
+    [
+     "koṇḍañña",
+     "noun",
+     "masc gen sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Imasmiñca pana veyyākaraṇasmiṁ bhaññamāne āyasmato koṇḍaññassa virajaṁ vītamalaṁ dhammacakkhuṁ udapādi:"
+   }
+  },
+  {
+   "form": "koṇḍañño",
+   "lookup_key": "koṇḍañño",
+   "status": "headword-hit",
+   "headword_ids": [
+    23035,
+    23036,
+    78810
+   ],
+   "grammar": [
+    [
+     "koṇḍañña",
+     "noun",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“aññāsi vata bho, koṇḍañño, aññāsi vata bho, koṇḍañño”ti."
+   }
+  },
+  {
+   "form": "kāmasukhallikānuyogo",
+   "lookup_key": "kāmasukhallikānuyogo",
+   "status": "headword-hit",
+   "headword_ids": [
+    21068
+   ],
+   "grammar": [
+    [
+     "kāmasukhallikānuyoga",
+     "noun",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yo cāyaṁ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasaṁhito, yo cāyaṁ attakilamathānuyogo dukkho anariyo anatthasaṁhito."
+   }
+  },
+  {
+   "form": "kāmataṇhā",
+   "lookup_key": "kāmataṇhā",
+   "status": "headword-hit",
+   "headword_ids": [
+    20990
+   ],
+   "grammar": [
+    [
+     "kāmataṇhā",
+     "noun",
+     "fem nom sg"
+    ],
+    [
+     "kāmataṇhā",
+     "noun",
+     "fem nom pl"
+    ],
+    [
+     "kāmataṇhā",
+     "noun",
+     "fem acc pl"
+    ],
+    [
+     "kāmataṇhā",
+     "noun",
+     "fem instr sg"
+    ],
+    [
+     "kāmataṇhā",
+     "noun",
+     "fem voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "kāmataṇhā, bhavataṇhā, vibhavataṇhā."
+   }
+  },
+  {
+   "form": "kāmesu",
+   "lookup_key": "kāmesu",
+   "status": "headword-hit",
+   "headword_ids": [
+    20957,
+    20958,
+    20959,
+    20960
+   ],
+   "grammar": [
+    [
+     "kāma",
+     "adj",
+     "masc loc pl"
+    ],
+    [
+     "kāma",
+     "adj",
+     "nt loc pl"
+    ],
+    [
+     "kāma",
+     "noun",
+     "masc loc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yo cāyaṁ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasaṁhito, yo cāyaṁ attakilamathānuyogo dukkho anariyo anatthasaṁhito."
+   }
+  },
+  {
+   "form": "labhati",
+   "lookup_key": "labhati",
+   "status": "headword-hit",
+   "headword_ids": [
+    55630,
+    55631,
+    78404
+   ],
+   "grammar": [
+    [
+     "labhati",
+     "verb",
+     "pr 3rd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—saṅkhittena pañcupādānakkhandhā dukkhā."
+   }
+  },
+  {
+   "form": "layena",
+   "lookup_key": "layena",
+   "status": "headword-hit",
+   "headword_ids": [
+    55659
+   ],
+   "grammar": [
+    [
+     "laya",
+     "noun",
+     "masc instr sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Itiha tena khaṇena tena layena tena muhuttena yāva brahmalokā saddo abbhuggacchi."
+   }
+  },
+  {
+   "form": "lokasmin",
+   "lookup_key": "lokasmin",
+   "status": "miss",
+   "headword_ids": [],
+   "grammar": [],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+   }
+  },
+  {
+   "form": "loke",
+   "lookup_key": "loke",
+   "status": "headword-hit",
+   "headword_ids": [
+    55972,
+    55973,
+    55974,
+    55975
+   ],
+   "grammar": [
+    [
+     "loka",
+     "noun",
+     "masc acc pl"
+    ],
+    [
+     "loka",
+     "noun",
+     "masc loc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "maggo",
+   "lookup_key": "maggo",
+   "status": "headword-hit",
+   "headword_ids": [
+    50495,
+    50496,
+    50497,
+    50498,
+    50499,
+    50500,
+    50561,
+    80438,
+    80680
+   ],
+   "grammar": [
+    [
+     "magga",
+     "noun",
+     "masc nom sg"
+    ],
+    [
+     "magga",
+     "adj",
+     "masc nom sg"
+    ],
+    [
+     "maggi",
+     "verb",
+     "aor 2nd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṁ"
+   }
+  },
+  {
+   "form": "majjhimā",
+   "lookup_key": "majjhimā",
+   "status": "headword-hit",
+   "headword_ids": [
+    50740,
+    50741,
+    50742,
+    50743,
+    50744,
+    50745,
+    77920,
+    78326,
+    86139,
+    89873
+   ],
+   "grammar": [
+    [
+     "majjhima",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "majjhima",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "majjhima",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "majjhima",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "majjhima",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "majjhima",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "majjhima",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "majjhima",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "majjhima",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "majjhima",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "majjhima",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "majjhima",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "majjhima",
+     "adj",
+     "nt voc sg"
+    ],
+    [
+     "majjhima",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "majjhima",
+     "noun",
+     "masc instr sg"
+    ],
+    [
+     "majjhima",
+     "noun",
+     "masc abl sg"
+    ],
+    [
+     "majjhima",
+     "noun",
+     "masc voc sg"
+    ],
+    [
+     "majjhima",
+     "noun",
+     "masc voc pl"
+    ],
+    [
+     "majjhima",
+     "noun",
+     "nt nom pl"
+    ],
+    [
+     "majjhima",
+     "noun",
+     "nt instr sg"
+    ],
+    [
+     "majjhima",
+     "noun",
+     "nt abl sg"
+    ],
+    [
+     "majjhima",
+     "noun",
+     "nt voc sg"
+    ],
+    [
+     "majjhima",
+     "noun",
+     "nt voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+   }
+  },
+  {
+   "form": "maraṇampi",
+   "lookup_key": "maraṇampi",
+   "status": "headword-hit",
+   "headword_ids": [
+    51445
+   ],
+   "grammar": [],
+   "splits": [
+    "maraṇaṃ + api",
+    "maraṇa + api"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—saṅkhittena pañcupādānakkhandhā dukkhā."
+   }
+  },
+  {
+   "form": "me",
+   "lookup_key": "me",
+   "status": "headword-hit",
+   "headword_ids": [
+    10868,
+    50426,
+    50429,
+    52133,
+    52134,
+    52519,
+    53163,
+    53164,
+    53165,
+    53166,
+    53167,
+    53168
+   ],
+   "grammar": [
+    [
+     "ahaṃ",
+     "pron",
+     "1st acc sg"
+    ],
+    [
+     "ahaṃ",
+     "pron",
+     "1st instr sg"
+    ],
+    [
+     "ahaṃ",
+     "pron",
+     "1st dat sg"
+    ],
+    [
+     "ahaṃ",
+     "pron",
+     "1st abl sg"
+    ],
+    [
+     "ahaṃ",
+     "pron",
+     "1st gen sg"
+    ],
+    [
+     "ma",
+     "letter",
+     "masc acc pl"
+    ],
+    [
+     "ma",
+     "letter",
+     "masc loc sg"
+    ],
+    [
+     "ma",
+     "ve",
+     "masc acc pl"
+    ],
+    [
+     "ma",
+     "ve",
+     "masc loc sg"
+    ],
+    [
+     "mā",
+     "noun",
+     "fem voc sg"
+    ],
+    [
+     "mā",
+     "noun",
+     "fem voc pl"
+    ],
+    [
+     "mā",
+     "root",
+     "masc acc pl"
+    ],
+    [
+     "mā",
+     "root",
+     "masc loc sg"
+    ],
+    [
+     "mi",
+     "ve",
+     "masc voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 16,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Idaṁ dukkhaṁ ariyasaccan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+   }
+  },
+  {
+   "form": "migadāye",
+   "lookup_key": "migadāye",
+   "status": "headword-hit",
+   "headword_ids": [
+    52532,
+    52533
+   ],
+   "grammar": [
+    [
+     "migadāya",
+     "noun",
+     "masc acc pl"
+    ],
+    [
+     "migadāya",
+     "noun",
+     "masc loc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ekaṁ samayaṁ bhagavā bārāṇasiyaṁ viharati isipatane migadāye."
+   }
+  },
+  {
+   "form": "muhuttena",
+   "lookup_key": "muhuttena",
+   "status": "headword-hit",
+   "headword_ids": [
+    53070,
+    53078,
+    79965
+   ],
+   "grammar": [
+    [
+     "muhutta",
+     "noun",
+     "masc instr sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Itiha tena khaṇena tena layena tena muhuttena yāva brahmalokā saddo abbhuggacchi."
+   }
+  },
+  {
+   "form": "mutti",
+   "lookup_key": "mutti",
+   "status": "headword-hit",
+   "headword_ids": [
+    52942,
+    52943
+   ],
+   "grammar": [
+    [
+     "mutti",
+     "noun",
+     "fem nom sg"
+    ],
+    [
+     "mutti",
+     "noun",
+     "fem voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "yo tassāyeva taṇhāya asesavirāganirodho cāgo paṭinissaggo mutti anālayo."
+   }
+  },
+  {
+   "form": "mārena",
+   "lookup_key": "mārena",
+   "status": "headword-hit",
+   "headword_ids": [
+    52373
+   ],
+   "grammar": [
+    [
+     "māra",
+     "noun",
+     "masc instr sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+   }
+  },
+  {
+   "form": "na",
+   "lookup_key": "na",
+   "status": "headword-hit",
+   "headword_ids": [
+    35345,
+    35346,
+    35347,
+    35348
+   ],
+   "grammar": [
+    [
+     "na",
+     "noun",
+     "masc voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“Dveme, bhikkhave, antā pabbajitena na sevitabbā."
+   }
+  },
+  {
+   "form": "nandirāgasahagatā",
+   "lookup_key": "nandirāgasahagatā",
+   "status": "headword-hit",
+   "headword_ids": [
+    35658
+   ],
+   "grammar": [
+    [
+     "nandirāgasahagata",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "nandirāgasahagata",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "nandirāgasahagata",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "nandirāgasahagata",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "nandirāgasahagata",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "nandirāgasahagata",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "nandirāgasahagata",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "nandirāgasahagata",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "nandirāgasahagata",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "nandirāgasahagata",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "nandirāgasahagata",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "nandirāgasahagata",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "nandirāgasahagata",
+     "adj",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "yāyaṁ taṇhā ponobbhavikā nandirāgasahagatā tatratatrābhinandinī, seyyathidaṁ"
+   }
+  },
+  {
+   "form": "natthi",
+   "lookup_key": "natthi",
+   "status": "headword-hit",
+   "headword_ids": [
+    35540,
+    35541
+   ],
+   "grammar": [
+    [
+     "natthi",
+     "verb",
+     "pr 3rd sg"
+    ],
+    [
+     "natthi",
+     "verb",
+     "pr 3rd pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘akuppā me vimutti, ayamantimā jāti, natthi dāni punabbhavo’”ti."
+   }
+  },
+  {
+   "form": "neva",
+   "lookup_key": "neva",
+   "status": "headword-hit",
+   "headword_ids": [
+    35345,
+    35346,
+    35347,
+    35348,
+    38823,
+    38824
+   ],
+   "grammar": [],
+   "splits": [
+    "na + eva"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "nibbānāya",
+   "lookup_key": "nibbānāya",
+   "status": "headword-hit",
+   "headword_ids": [
+    37569,
+    37570
+   ],
+   "grammar": [
+    [
+     "nibbāna",
+     "noun",
+     "nt dat sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+   }
+  },
+  {
+   "form": "nimmānaratī",
+   "lookup_key": "nimmānaratī",
+   "status": "headword-hit",
+   "headword_ids": [
+    37852,
+    37853,
+    37854
+   ],
+   "grammar": [
+    [
+     "nimmānaratino",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "nimmānaratino",
+     "noun",
+     "masc acc pl"
+    ],
+    [
+     "nimmānaratino",
+     "noun",
+     "masc voc pl"
+    ],
+    [
+     "nimmānaratī",
+     "adj",
+     "masc nom sg"
+    ],
+    [
+     "nimmānaratī",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "nimmānaratī",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "nimmānaratī",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "nimmānaratī",
+     "adj",
+     "masc acc pl"
+    ],
+    [
+     "nimmānaratī",
+     "adj",
+     "nt acc pl"
+    ],
+    [
+     "nimmānaratī",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "nimmānaratī",
+     "adj",
+     "nt voc pl"
+    ],
+    [
+     "nimmānaratī",
+     "noun",
+     "masc nom sg"
+    ],
+    [
+     "nimmānaratī",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "nimmānaratī",
+     "noun",
+     "masc acc pl"
+    ],
+    [
+     "nimmānaratī",
+     "noun",
+     "masc voc sg"
+    ],
+    [
+     "nimmānaratī",
+     "noun",
+     "masc voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "nimmānaratī devā …pe…"
+   }
+  },
+  {
+   "form": "nirodhadhamman",
+   "lookup_key": "nirodhadhamman",
+   "status": "miss",
+   "headword_ids": [],
+   "grammar": [],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“yaṁ kiñci samudayadhammaṁ sabbaṁ taṁ nirodhadhamman”ti."
+   }
+  },
+  {
+   "form": "nāmaṁ",
+   "lookup_key": "nāmaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    36428,
+    36429,
+    36430,
+    36431,
+    83214
+   ],
+   "grammar": [
+    [
+     "nāma",
+     "noun",
+     "nt nom sg"
+    ],
+    [
+     "nāma",
+     "noun",
+     "nt acc sg"
+    ],
+    [
+     "nāma",
+     "noun",
+     "nt voc sg"
+    ],
+    [
+     "nāma",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "nāma",
+     "adj",
+     "masc acc sg"
+    ],
+    [
+     "nāma",
+     "adj",
+     "fem acc sg"
+    ],
+    [
+     "nāma",
+     "adj",
+     "nt acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Iti hidaṁ āyasmato koṇḍaññassa “aññāsikoṇḍañño” tveva nāmaṁ ahosīti."
+   }
+  },
+  {
+   "form": "obhāso",
+   "lookup_key": "obhāso",
+   "status": "headword-hit",
+   "headword_ids": [
+    18770,
+    18771,
+    18772,
+    18784
+   ],
+   "grammar": [
+    [
+     "obhāsa",
+     "noun",
+     "masc nom sg"
+    ],
+    [
+     "obhāsa",
+     "adj",
+     "masc nom sg"
+    ],
+    [
+     "obhāsi",
+     "verb",
+     "aor 2nd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayañca dasasahassilokadhātu saṅkampi sampakampi sampavedhi, appamāṇo ca uḷāro obhāso loke pāturahosi atikkamma devānaṁ devānubhāvanti."
+   }
+  },
+  {
+   "form": "pabbajitena",
+   "lookup_key": "pabbajitena",
+   "status": "headword-hit",
+   "headword_ids": [
+    42476,
+    42477
+   ],
+   "grammar": [
+    [
+     "pabbajita",
+     "noun",
+     "masc instr sg"
+    ],
+    [
+     "pabbajita",
+     "pp",
+     "masc instr sg"
+    ],
+    [
+     "pabbajita",
+     "pp",
+     "nt instr sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“Dveme, bhikkhave, antā pabbajitena na sevitabbā."
+   }
+  },
+  {
+   "form": "paccaññāsiṁ",
+   "lookup_key": "paccaññāsiṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    39308
+   ],
+   "grammar": [
+    [
+     "paccaññāsi",
+     "verb",
+     "aor 1st sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "pahātabban’ti",
+   "lookup_key": "pahātabbanti",
+   "status": "headword-hit",
+   "headword_ids": [
+    45072
+   ],
+   "grammar": [],
+   "splits": [
+    "pahātabbaṃ + iti"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Taṁ kho panidaṁ dukkhasamudayaṁ ariyasaccaṁ pahātabban’ti me, bhikkhave, pubbe …pe… udapādi."
+   }
+  },
+  {
+   "form": "pahīnan’ti",
+   "lookup_key": "pahīnanti",
+   "status": "headword-hit",
+   "headword_ids": [
+    45133
+   ],
+   "grammar": [],
+   "splits": [
+    "pahīnaṃ + iti"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Taṁ kho panidaṁ dukkhasamudayaṁ ariyasaccaṁ pahīnan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+   }
+  },
+  {
+   "form": "pajāya",
+   "lookup_key": "pajāya",
+   "status": "headword-hit",
+   "headword_ids": [
+    39694,
+    39695,
+    39696,
+    39713,
+    39715
+   ],
+   "grammar": [
+    [
+     "pajā",
+     "noun",
+     "fem instr sg"
+    ],
+    [
+     "pajā",
+     "noun",
+     "fem dat sg"
+    ],
+    [
+     "pajā",
+     "noun",
+     "fem abl sg"
+    ],
+    [
+     "pajā",
+     "noun",
+     "fem gen sg"
+    ],
+    [
+     "pajā",
+     "noun",
+     "fem loc sg"
+    ],
+    [
+     "pajāyati",
+     "verb",
+     "imp 2nd sg"
+    ],
+    [
+     "pajāyi",
+     "verb",
+     "reflx aor 1st sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "pana",
+   "lookup_key": "pana",
+   "status": "headword-hit",
+   "headword_ids": [
+    42281
+   ],
+   "grammar": [],
+   "splits": [],
+   "occurrences": 7,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Idaṁ kho pana, bhikkhave, dukkhaṁ ariyasaccaṁ"
+   }
+  },
+  {
+   "form": "panidaṁ",
+   "lookup_key": "panidaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    42312
+   ],
+   "grammar": [],
+   "splits": [
+    "pana + idaṃ"
+   ],
+   "occurrences": 8,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Taṁ kho panidaṁ dukkhaṁ ariyasaccaṁ pariññeyyan’ti me, bhikkhave, pubbe …pe… udapādi."
+   }
+  },
+  {
+   "form": "paranimmitavasavattī",
+   "lookup_key": "paranimmitavasavattī",
+   "status": "headword-hit",
+   "headword_ids": [
+    42931,
+    42932
+   ],
+   "grammar": [
+    [
+     "paranimmitavasavattī",
+     "adj",
+     "masc nom sg"
+    ],
+    [
+     "paranimmitavasavattī",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "paranimmitavasavattī",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "paranimmitavasavattī",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "paranimmitavasavattī",
+     "adj",
+     "masc acc pl"
+    ],
+    [
+     "paranimmitavasavattī",
+     "adj",
+     "nt acc pl"
+    ],
+    [
+     "paranimmitavasavattī",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "paranimmitavasavattī",
+     "adj",
+     "nt voc pl"
+    ],
+    [
+     "paranimmitavasavattī",
+     "noun",
+     "masc nom sg"
+    ],
+    [
+     "paranimmitavasavattī",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "paranimmitavasavattī",
+     "noun",
+     "masc acc pl"
+    ],
+    [
+     "paranimmitavasavattī",
+     "noun",
+     "masc voc sg"
+    ],
+    [
+     "paranimmitavasavattī",
+     "noun",
+     "masc voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "paranimmitavasavattī devā …pe…"
+   }
+  },
+  {
+   "form": "pariññeyyan’ti",
+   "lookup_key": "pariññeyyanti",
+   "status": "headword-hit",
+   "headword_ids": [
+    43416,
+    43417
+   ],
+   "grammar": [],
+   "splits": [
+    "pariññeyyaṃ + iti"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Taṁ kho panidaṁ dukkhaṁ ariyasaccaṁ pariññeyyan’ti me, bhikkhave, pubbe …pe… udapādi."
+   }
+  },
+  {
+   "form": "pariññātan’ti",
+   "lookup_key": "pariññātanti",
+   "status": "headword-hit",
+   "headword_ids": [
+    43403
+   ],
+   "grammar": [],
+   "splits": [
+    "pariññātaṃ + iti"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Taṁ kho panidaṁ dukkhaṁ ariyasaccaṁ pariññātan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+   }
+  },
+  {
+   "form": "pavattitaṁ",
+   "lookup_key": "pavattitaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    44856,
+    44857
+   ],
+   "grammar": [
+    [
+     "pavattita",
+     "pp",
+     "nt nom sg"
+    ],
+    [
+     "pavattita",
+     "pp",
+     "masc acc sg"
+    ],
+    [
+     "pavattita",
+     "pp",
+     "fem acc sg"
+    ],
+    [
+     "pavattita",
+     "pp",
+     "nt acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+   }
+  },
+  {
+   "form": "Pavattite",
+   "lookup_key": "pavattite",
+   "status": "headword-hit",
+   "headword_ids": [
+    44856,
+    44857
+   ],
+   "grammar": [
+    [
+     "pavattita",
+     "pp",
+     "masc acc pl"
+    ],
+    [
+     "pavattita",
+     "pp",
+     "nt acc pl"
+    ],
+    [
+     "pavattita",
+     "pp",
+     "masc loc sg"
+    ],
+    [
+     "pavattita",
+     "pp",
+     "nt loc sg"
+    ],
+    [
+     "pavattita",
+     "pp",
+     "fem voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Pavattite ca pana bhagavatā dhammacakke bhummā devā saddamanussāvesuṁ:"
+   }
+  },
+  {
+   "form": "pañcavaggiye",
+   "lookup_key": "pañcavaggiye",
+   "status": "headword-hit",
+   "headword_ids": [
+    39898
+   ],
+   "grammar": [
+    [
+     "pañcavaggiya",
+     "adj",
+     "masc acc pl"
+    ],
+    [
+     "pañcavaggiya",
+     "adj",
+     "nt acc pl"
+    ],
+    [
+     "pañcavaggiya",
+     "adj",
+     "masc loc sg"
+    ],
+    [
+     "pañcavaggiya",
+     "adj",
+     "nt loc sg"
+    ],
+    [
+     "pañcavaggiya",
+     "adj",
+     "fem voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Tatra kho bhagavā pañcavaggiye bhikkhū āmantesi:"
+   }
+  },
+  {
+   "form": "pañcavaggiyā",
+   "lookup_key": "pañcavaggiyā",
+   "status": "headword-hit",
+   "headword_ids": [
+    39898
+   ],
+   "grammar": [
+    [
+     "pañcavaggiya",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "pañcavaggiya",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "pañcavaggiya",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "pañcavaggiya",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "pañcavaggiya",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "pañcavaggiya",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "pañcavaggiya",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "pañcavaggiya",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "pañcavaggiya",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "pañcavaggiya",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "pañcavaggiya",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "pañcavaggiya",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "pañcavaggiya",
+     "adj",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Attamanā pañcavaggiyā bhikkhū bhagavato bhāsitaṁ abhinandunti."
+   }
+  },
+  {
+   "form": "pañcupādānakkhandhā",
+   "lookup_key": "pañcupādānakkhandhā",
+   "status": "headword-hit",
+   "headword_ids": [
+    39950
+   ],
+   "grammar": [
+    [
+     "pañcupādānakkhandhā",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "pañcupādānakkhandhā",
+     "noun",
+     "masc voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—saṅkhittena pañcupādānakkhandhā dukkhā."
+   }
+  },
+  {
+   "form": "paññā",
+   "lookup_key": "paññā",
+   "status": "headword-hit",
+   "headword_ids": [
+    39963,
+    39994,
+    39995
+   ],
+   "grammar": [
+    [
+     "pañña",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "pañña",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "pañña",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "pañña",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "pañña",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "pañña",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "pañña",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "pañña",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "pañña",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "pañña",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "pañña",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "pañña",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "pañña",
+     "adj",
+     "nt voc sg"
+    ],
+    [
+     "paññā",
+     "noun",
+     "fem nom sg"
+    ],
+    [
+     "paññā",
+     "noun",
+     "fem nom pl"
+    ],
+    [
+     "paññā",
+     "noun",
+     "fem acc pl"
+    ],
+    [
+     "paññā",
+     "noun",
+     "fem instr sg"
+    ],
+    [
+     "paññā",
+     "noun",
+     "fem voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 8,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Idaṁ dukkhaṁ ariyasaccan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+   }
+  },
+  {
+   "form": "paṭinissaggo",
+   "lookup_key": "paṭinissaggo",
+   "status": "headword-hit",
+   "headword_ids": [
+    40494
+   ],
+   "grammar": [
+    [
+     "paṭinissagga",
+     "noun",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "yo tassāyeva taṇhāya asesavirāganirodho cāgo paṭinissaggo mutti anālayo."
+   }
+  },
+  {
+   "form": "paṭipadā",
+   "lookup_key": "paṭipadā",
+   "status": "headword-hit",
+   "headword_ids": [
+    40545,
+    40546,
+    40548,
+    40549,
+    40550
+   ],
+   "grammar": [
+    [
+     "paṭipada",
+     "noun",
+     "nt nom pl"
+    ],
+    [
+     "paṭipada",
+     "noun",
+     "nt instr sg"
+    ],
+    [
+     "paṭipada",
+     "noun",
+     "nt abl sg"
+    ],
+    [
+     "paṭipada",
+     "noun",
+     "nt voc sg"
+    ],
+    [
+     "paṭipada",
+     "noun",
+     "nt voc pl"
+    ],
+    [
+     "paṭipada",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "paṭipada",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "paṭipada",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "paṭipada",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "paṭipada",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "paṭipada",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "paṭipada",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "paṭipada",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "paṭipada",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "paṭipada",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "paṭipada",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "paṭipada",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "paṭipada",
+     "adj",
+     "nt voc sg"
+    ],
+    [
+     "paṭipadā",
+     "noun",
+     "fem nom sg"
+    ],
+    [
+     "paṭipadā",
+     "noun",
+     "fem nom pl"
+    ],
+    [
+     "paṭipadā",
+     "noun",
+     "fem acc pl"
+    ],
+    [
+     "paṭipadā",
+     "noun",
+     "fem instr sg"
+    ],
+    [
+     "paṭipadā",
+     "noun",
+     "fem voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 7,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+   }
+  },
+  {
+   "form": "pe",
+   "lookup_key": "pe",
+   "status": "headword-hit",
+   "headword_ids": [
+    38950,
+    38952,
+    45215,
+    45424,
+    47284,
+    80427
+   ],
+   "grammar": [
+    [
+     "pa",
+     "adj",
+     "masc acc pl"
+    ],
+    [
+     "pa",
+     "adj",
+     "nt acc pl"
+    ],
+    [
+     "pa",
+     "adj",
+     "masc loc sg"
+    ],
+    [
+     "pa",
+     "adj",
+     "nt loc sg"
+    ],
+    [
+     "pa",
+     "adj",
+     "fem voc sg"
+    ],
+    [
+     "pa",
+     "letter",
+     "masc acc pl"
+    ],
+    [
+     "pa",
+     "letter",
+     "masc loc sg"
+    ],
+    [
+     "pā",
+     "root",
+     "masc acc pl"
+    ],
+    [
+     "pā",
+     "root",
+     "masc loc sg"
+    ],
+    [
+     "pāti",
+     "verb",
+     "reflx pr 1st sg"
+    ],
+    [
+     "pāti",
+     "verb",
+     "reflx imp 1st sg"
+    ],
+    [
+     "pāti",
+     "verb",
+     "opt 3rd sg"
+    ],
+    [
+     "pāti",
+     "verb",
+     "opt 2nd sg"
+    ],
+    [
+     "pāti",
+     "verb",
+     "opt 1st sg"
+    ],
+    [
+     "peti",
+     "verb",
+     "reflx imp 1st sg"
+    ],
+    [
+     "peti",
+     "verb",
+     "opt 3rd sg"
+    ],
+    [
+     "peti",
+     "verb",
+     "opt 2nd sg"
+    ],
+    [
+     "peti",
+     "verb",
+     "opt 1st sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 10,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "sammādiṭṭhi …pe… sammāsamādhi."
+   }
+  },
+  {
+   "form": "piyehi",
+   "lookup_key": "piyehi",
+   "status": "headword-hit",
+   "headword_ids": [
+    46170,
+    46171,
+    46172,
+    46173,
+    46174
+   ],
+   "grammar": [
+    [
+     "piya",
+     "adj",
+     "masc instr pl"
+    ],
+    [
+     "piya",
+     "adj",
+     "nt instr pl"
+    ],
+    [
+     "piya",
+     "adj",
+     "masc abl pl"
+    ],
+    [
+     "piya",
+     "adj",
+     "nt abl pl"
+    ],
+    [
+     "piya",
+     "noun",
+     "nt instr pl"
+    ],
+    [
+     "piya",
+     "noun",
+     "nt abl pl"
+    ],
+    [
+     "piya",
+     "noun",
+     "masc instr pl"
+    ],
+    [
+     "piya",
+     "noun",
+     "masc abl pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—saṅkhittena pañcupādānakkhandhā dukkhā."
+   }
+  },
+  {
+   "form": "ponobbhavikā",
+   "lookup_key": "ponobbhavikā",
+   "status": "headword-hit",
+   "headword_ids": [
+    47463
+   ],
+   "grammar": [
+    [
+     "ponobbhavika",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "ponobbhavika",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "ponobbhavika",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "ponobbhavika",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "ponobbhavika",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "ponobbhavika",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "ponobbhavika",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "ponobbhavika",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "ponobbhavika",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "ponobbhavika",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "ponobbhavika",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "ponobbhavika",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "ponobbhavika",
+     "adj",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "yāyaṁ taṇhā ponobbhavikā nandirāgasahagatā tatratatrābhinandinī, seyyathidaṁ"
+   }
+  },
+  {
+   "form": "pothujjaniko",
+   "lookup_key": "pothujjaniko",
+   "status": "headword-hit",
+   "headword_ids": [
+    47458
+   ],
+   "grammar": [
+    [
+     "pothujjanika",
+     "adj",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yo cāyaṁ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasaṁhito, yo cāyaṁ attakilamathānuyogo dukkho anariyo anatthasaṁhito."
+   }
+  },
+  {
+   "form": "pubbe",
+   "lookup_key": "pubbe",
+   "status": "headword-hit",
+   "headword_ids": [
+    46819,
+    46820,
+    46821,
+    46822,
+    46823,
+    46824,
+    46904,
+    46920,
+    46921
+   ],
+   "grammar": [
+    [
+     "pubba",
+     "prep",
+     "masc acc pl"
+    ],
+    [
+     "pubba",
+     "prep",
+     "nt acc pl"
+    ],
+    [
+     "pubba",
+     "prep",
+     "masc loc sg"
+    ],
+    [
+     "pubba",
+     "prep",
+     "nt loc sg"
+    ],
+    [
+     "pubba",
+     "prep",
+     "fem voc sg"
+    ],
+    [
+     "pubba",
+     "adj",
+     "masc acc pl"
+    ],
+    [
+     "pubba",
+     "adj",
+     "nt acc pl"
+    ],
+    [
+     "pubba",
+     "adj",
+     "masc loc sg"
+    ],
+    [
+     "pubba",
+     "adj",
+     "nt loc sg"
+    ],
+    [
+     "pubba",
+     "adj",
+     "fem voc sg"
+    ],
+    [
+     "pubba",
+     "noun",
+     "masc acc pl"
+    ],
+    [
+     "pubba",
+     "noun",
+     "masc loc sg"
+    ],
+    [
+     "pubbā",
+     "noun",
+     "fem voc sg"
+    ],
+    [
+     "pubbā",
+     "noun",
+     "fem voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 12,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Idaṁ dukkhaṁ ariyasaccan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+   }
+  },
+  {
+   "form": "punabbhavo",
+   "lookup_key": "punabbhavo",
+   "status": "headword-hit",
+   "headword_ids": [
+    46750
+   ],
+   "grammar": [
+    [
+     "punabbhava",
+     "noun",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘akuppā me vimutti, ayamantimā jāti, natthi dāni punabbhavo’”ti."
+   }
+  },
+  {
+   "form": "pāturahosi",
+   "lookup_key": "pāturahosi",
+   "status": "headword-hit",
+   "headword_ids": [
+    45462
+   ],
+   "grammar": [
+    [
+     "pāturahosi",
+     "verb",
+     "aor 3rd sg"
+    ],
+    [
+     "pāturahosi",
+     "verb",
+     "aor 2nd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayañca dasasahassilokadhātu saṅkampi sampakampi sampavedhi, appamāṇo ca uḷāro obhāso loke pāturahosi atikkamma devānaṁ devānubhāvanti."
+   }
+  },
+  {
+   "form": "sabbaṁ",
+   "lookup_key": "sabbaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    58771,
+    58772,
+    58773,
+    59000
+   ],
+   "grammar": [
+    [
+     "sabba",
+     "pron",
+     "nt nom sg"
+    ],
+    [
+     "sabba",
+     "pron",
+     "masc acc sg"
+    ],
+    [
+     "sabba",
+     "pron",
+     "fem acc sg"
+    ],
+    [
+     "sabba",
+     "pron",
+     "nt acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“yaṁ kiñci samudayadhammaṁ sabbaṁ taṁ nirodhadhamman”ti."
+   }
+  },
+  {
+   "form": "sabrahmake",
+   "lookup_key": "sabrahmake",
+   "status": "headword-hit",
+   "headword_ids": [
+    59062
+   ],
+   "grammar": [
+    [
+     "sabrahmaka",
+     "adj",
+     "masc acc pl"
+    ],
+    [
+     "sabrahmaka",
+     "adj",
+     "nt acc pl"
+    ],
+    [
+     "sabrahmaka",
+     "adj",
+     "masc loc sg"
+    ],
+    [
+     "sabrahmaka",
+     "adj",
+     "nt loc sg"
+    ],
+    [
+     "sabrahmaka",
+     "adj",
+     "fem voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "sacchikatan’ti",
+   "lookup_key": "sacchikatanti",
+   "status": "headword-hit",
+   "headword_ids": [
+    57177
+   ],
+   "grammar": [],
+   "splits": [
+    "sacchikataṃ + iti"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Taṁ kho panidaṁ dukkhanirodhaṁ ariyasaccaṁ sacchikatan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+   }
+  },
+  {
+   "form": "sacchikātabban’ti",
+   "lookup_key": "sacchikātabbanti",
+   "status": "headword-hit",
+   "headword_ids": [
+    57190
+   ],
+   "grammar": [],
+   "splits": [
+    "sacchikātabbaṃ + iti"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Taṁ kho panidaṁ dukkhanirodhaṁ ariyasaccaṁ sacchikātabban’ti me, bhikkhave, pubbe …pe… udapādi."
+   }
+  },
+  {
+   "form": "saddamanussāvesuṁ",
+   "lookup_key": "saddamanussāvesuṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    57994
+   ],
+   "grammar": [
+    [
+     "saddamanussāvesi",
+     "verb",
+     "aor 3rd pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Pavattite ca pana bhagavatā dhammacakke bhummā devā saddamanussāvesuṁ:"
+   }
+  },
+  {
+   "form": "saddaṁ",
+   "lookup_key": "saddaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    57972,
+    57973,
+    57974,
+    57975,
+    57976,
+    57977,
+    83215
+   ],
+   "grammar": [
+    [
+     "sadda",
+     "noun",
+     "masc acc sg"
+    ],
+    [
+     "sadda",
+     "noun",
+     "nt nom sg"
+    ],
+    [
+     "sadda",
+     "noun",
+     "nt acc sg"
+    ],
+    [
+     "sadda",
+     "noun",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Bhummānaṁ devānaṁ saddaṁ sutvā cātumahārājikā devā saddamanussāvesuṁ:"
+   }
+  },
+  {
+   "form": "saddo",
+   "lookup_key": "saddo",
+   "status": "headword-hit",
+   "headword_ids": [
+    57972,
+    57973,
+    57974,
+    57975,
+    57977,
+    83215
+   ],
+   "grammar": [
+    [
+     "sadda",
+     "noun",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Itiha tena khaṇena tena layena tena muhuttena yāva brahmalokā saddo abbhuggacchi."
+   }
+  },
+  {
+   "form": "sadevake",
+   "lookup_key": "sadevake",
+   "status": "headword-hit",
+   "headword_ids": [
+    57966
+   ],
+   "grammar": [
+    [
+     "sadevaka",
+     "adj",
+     "masc acc pl"
+    ],
+    [
+     "sadevaka",
+     "adj",
+     "nt acc pl"
+    ],
+    [
+     "sadevaka",
+     "adj",
+     "masc loc sg"
+    ],
+    [
+     "sadevaka",
+     "adj",
+     "nt loc sg"
+    ],
+    [
+     "sadevaka",
+     "adj",
+     "fem voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "sadevamanussāya",
+   "lookup_key": "sadevamanussāya",
+   "status": "headword-hit",
+   "headword_ids": [
+    57967
+   ],
+   "grammar": [
+    [
+     "sadevamanussa",
+     "adj",
+     "fem instr sg"
+    ],
+    [
+     "sadevamanussa",
+     "adj",
+     "masc dat sg"
+    ],
+    [
+     "sadevamanussa",
+     "adj",
+     "fem dat sg"
+    ],
+    [
+     "sadevamanussa",
+     "adj",
+     "nt dat sg"
+    ],
+    [
+     "sadevamanussa",
+     "adj",
+     "fem abl sg"
+    ],
+    [
+     "sadevamanussa",
+     "adj",
+     "fem gen sg"
+    ],
+    [
+     "sadevamanussa",
+     "adj",
+     "fem loc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "samayaṁ",
+   "lookup_key": "samayaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    59451,
+    59452,
+    59453,
+    59454,
+    59455,
+    59456,
+    80058
+   ],
+   "grammar": [
+    [
+     "samaya",
+     "noun",
+     "masc acc sg"
+    ],
+    [
+     "samayanta",
+     "prp",
+     "masc nom sg"
+    ],
+    [
+     "samayanta",
+     "prp",
+     "nt nom sg"
+    ],
+    [
+     "samayanta",
+     "prp",
+     "masc voc sg"
+    ],
+    [
+     "samayanta",
+     "prp",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ekaṁ samayaṁ bhagavā bārāṇasiyaṁ viharati isipatane migadāye."
+   }
+  },
+  {
+   "form": "samaṇena",
+   "lookup_key": "samaṇena",
+   "status": "headword-hit",
+   "headword_ids": [
+    59177,
+    59178
+   ],
+   "grammar": [
+    [
+     "samaṇa",
+     "noun",
+     "masc instr sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+   }
+  },
+  {
+   "form": "sambodhāya",
+   "lookup_key": "sambodhāya",
+   "status": "headword-hit",
+   "headword_ids": [
+    60601
+   ],
+   "grammar": [
+    [
+     "sambodha",
+     "noun",
+     "masc dat sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+   }
+  },
+  {
+   "form": "sammādiṭṭhi",
+   "lookup_key": "sammādiṭṭhi",
+   "status": "headword-hit",
+   "headword_ids": [
+    60799,
+    60800,
+    60801,
+    78138
+   ],
+   "grammar": [
+    [
+     "sammādiṭṭhi",
+     "noun",
+     "fem nom sg"
+    ],
+    [
+     "sammādiṭṭhi",
+     "noun",
+     "fem voc sg"
+    ],
+    [
+     "sammādiṭṭhi",
+     "adj",
+     "masc nom sg"
+    ],
+    [
+     "sammādiṭṭhi",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "sammādiṭṭhi",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "sammādiṭṭhi",
+     "adj",
+     "nt acc sg"
+    ],
+    [
+     "sammādiṭṭhi",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "sammādiṭṭhi",
+     "adj",
+     "fem voc sg"
+    ],
+    [
+     "sammādiṭṭhi",
+     "adj",
+     "nt voc sg"
+    ],
+    [
+     "sammādiṭṭhī",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "sammādiṭṭhī",
+     "adj",
+     "nt acc sg"
+    ],
+    [
+     "sammādiṭṭhī",
+     "adj",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi."
+   }
+  },
+  {
+   "form": "sammākammanto",
+   "lookup_key": "sammākammanto",
+   "status": "headword-hit",
+   "headword_ids": [
+    60793,
+    60794
+   ],
+   "grammar": [
+    [
+     "sammākammanta",
+     "noun",
+     "masc nom sg"
+    ],
+    [
+     "sammākammanta",
+     "adj",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi."
+   }
+  },
+  {
+   "form": "sammāsambodhiṁ",
+   "lookup_key": "sammāsambodhiṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    60855
+   ],
+   "grammar": [
+    [
+     "sammāsambodhi",
+     "noun",
+     "fem acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "sammāsamādhi",
+   "lookup_key": "sammāsamādhi",
+   "status": "headword-hit",
+   "headword_ids": [
+    60840,
+    60841
+   ],
+   "grammar": [
+    [
+     "sammāsamādhi",
+     "noun",
+     "masc nom sg"
+    ],
+    [
+     "sammāsamādhi",
+     "noun",
+     "masc voc sg"
+    ],
+    [
+     "sammāsamādhi",
+     "adj",
+     "masc nom sg"
+    ],
+    [
+     "sammāsamādhi",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "sammāsamādhi",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "sammāsamādhi",
+     "adj",
+     "nt acc sg"
+    ],
+    [
+     "sammāsamādhi",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "sammāsamādhi",
+     "adj",
+     "fem voc sg"
+    ],
+    [
+     "sammāsamādhi",
+     "adj",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi."
+   }
+  },
+  {
+   "form": "sammāsati",
+   "lookup_key": "sammāsati",
+   "status": "headword-hit",
+   "headword_ids": [
+    60837,
+    60838,
+    60839
+   ],
+   "grammar": [
+    [
+     "sammāsati",
+     "noun",
+     "fem nom sg"
+    ],
+    [
+     "sammāsati",
+     "noun",
+     "fem voc sg"
+    ],
+    [
+     "sammāsati",
+     "adj",
+     "masc nom sg"
+    ],
+    [
+     "sammāsati",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "sammāsati",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "sammāsati",
+     "adj",
+     "nt acc sg"
+    ],
+    [
+     "sammāsati",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "sammāsati",
+     "adj",
+     "fem voc sg"
+    ],
+    [
+     "sammāsati",
+     "adj",
+     "nt voc sg"
+    ],
+    [
+     "sammāsatī",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "sammāsatī",
+     "adj",
+     "nt acc sg"
+    ],
+    [
+     "sammāsatī",
+     "adj",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi."
+   }
+  },
+  {
+   "form": "sammāsaṅkappo",
+   "lookup_key": "sammāsaṅkappo",
+   "status": "headword-hit",
+   "headword_ids": [
+    60835,
+    60836
+   ],
+   "grammar": [
+    [
+     "sammāsaṅkappa",
+     "noun",
+     "masc nom sg"
+    ],
+    [
+     "sammāsaṅkappa",
+     "adj",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi."
+   }
+  },
+  {
+   "form": "sammāvācā",
+   "lookup_key": "sammāvācā",
+   "status": "headword-hit",
+   "headword_ids": [
+    60858,
+    60859
+   ],
+   "grammar": [
+    [
+     "sammāvāca",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "sammāvāca",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "sammāvāca",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "sammāvāca",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "sammāvāca",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "sammāvāca",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "sammāvāca",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "sammāvāca",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "sammāvāca",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "sammāvāca",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "sammāvāca",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "sammāvāca",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "sammāvāca",
+     "adj",
+     "nt voc sg"
+    ],
+    [
+     "sammāvācā",
+     "noun",
+     "fem nom sg"
+    ],
+    [
+     "sammāvācā",
+     "noun",
+     "fem nom pl"
+    ],
+    [
+     "sammāvācā",
+     "noun",
+     "fem acc pl"
+    ],
+    [
+     "sammāvācā",
+     "noun",
+     "fem instr sg"
+    ],
+    [
+     "sammāvācā",
+     "noun",
+     "fem voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi."
+   }
+  },
+  {
+   "form": "sammāvāyāmo",
+   "lookup_key": "sammāvāyāmo",
+   "status": "headword-hit",
+   "headword_ids": [
+    60860,
+    60861
+   ],
+   "grammar": [
+    [
+     "sammāvāyāma",
+     "noun",
+     "masc nom sg"
+    ],
+    [
+     "sammāvāyāma",
+     "adj",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi."
+   }
+  },
+  {
+   "form": "sammāājīvo",
+   "lookup_key": "sammāājīvo",
+   "status": "headword-hit",
+   "headword_ids": [
+    60791,
+    60792
+   ],
+   "grammar": [
+    [
+     "sammāājīva",
+     "noun",
+     "masc nom sg"
+    ],
+    [
+     "sammāājīva",
+     "adj",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi."
+   }
+  },
+  {
+   "form": "sampakampi",
+   "lookup_key": "sampakampi",
+   "status": "headword-hit",
+   "headword_ids": [
+    60215,
+    89278
+   ],
+   "grammar": [
+    [
+     "sampakampi",
+     "verb",
+     "aor 3rd sg"
+    ],
+    [
+     "sampakampi",
+     "verb",
+     "aor 2nd sg"
+    ],
+    [
+     "sampakampī",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "sampakampī",
+     "adj",
+     "nt acc sg"
+    ],
+    [
+     "sampakampī",
+     "adj",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayañca dasasahassilokadhātu saṅkampi sampakampi sampavedhi, appamāṇo ca uḷāro obhāso loke pāturahosi atikkamma devānaṁ devānubhāvanti."
+   }
+  },
+  {
+   "form": "sampavedhi",
+   "lookup_key": "sampavedhi",
+   "status": "headword-hit",
+   "headword_ids": [
+    60404,
+    60406
+   ],
+   "grammar": [
+    [
+     "sampavedhi",
+     "verb",
+     "aor 3rd sg"
+    ],
+    [
+     "sampavedhi",
+     "verb",
+     "aor 2nd sg"
+    ],
+    [
+     "sampavedhī",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "sampavedhī",
+     "adj",
+     "nt acc sg"
+    ],
+    [
+     "sampavedhī",
+     "adj",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayañca dasasahassilokadhātu saṅkampi sampakampi sampavedhi, appamāṇo ca uḷāro obhāso loke pāturahosi atikkamma devānaṁ devānubhāvanti."
+   }
+  },
+  {
+   "form": "sampayogo",
+   "lookup_key": "sampayogo",
+   "status": "headword-hit",
+   "headword_ids": [
+    60318
+   ],
+   "grammar": [
+    [
+     "sampayoga",
+     "noun",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—saṅkhittena pañcupādānakkhandhā dukkhā."
+   }
+  },
+  {
+   "form": "samudayadhammaṁ",
+   "lookup_key": "samudayadhammaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    59988,
+    89243
+   ],
+   "grammar": [
+    [
+     "samudayadhamma",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "samudayadhamma",
+     "adj",
+     "masc acc sg"
+    ],
+    [
+     "samudayadhamma",
+     "adj",
+     "fem acc sg"
+    ],
+    [
+     "samudayadhamma",
+     "adj",
+     "nt acc sg"
+    ],
+    [
+     "samudayadhamma",
+     "noun",
+     "masc acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“yaṁ kiñci samudayadhammaṁ sabbaṁ taṁ nirodhadhamman”ti."
+   }
+  },
+  {
+   "form": "samārake",
+   "lookup_key": "samārake",
+   "status": "headword-hit",
+   "headword_ids": [
+    59772
+   ],
+   "grammar": [
+    [
+     "samāraka",
+     "adj",
+     "masc acc pl"
+    ],
+    [
+     "samāraka",
+     "adj",
+     "nt acc pl"
+    ],
+    [
+     "samāraka",
+     "adj",
+     "masc loc sg"
+    ],
+    [
+     "samāraka",
+     "adj",
+     "nt loc sg"
+    ],
+    [
+     "samāraka",
+     "adj",
+     "fem voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "sassamaṇabrāhmaṇiyā",
+   "lookup_key": "sassamaṇabrāhmaṇiyā",
+   "status": "headword-hit",
+   "headword_ids": [
+    61293
+   ],
+   "grammar": [
+    [
+     "sassamaṇabrāhmaṇa",
+     "adj",
+     "fem instr sg"
+    ],
+    [
+     "sassamaṇabrāhmaṇa",
+     "adj",
+     "fem dat sg"
+    ],
+    [
+     "sassamaṇabrāhmaṇa",
+     "adj",
+     "fem abl sg"
+    ],
+    [
+     "sassamaṇabrāhmaṇa",
+     "adj",
+     "fem gen sg"
+    ],
+    [
+     "sassamaṇabrāhmaṇa",
+     "adj",
+     "fem loc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "saṁvattati",
+   "lookup_key": "saṃvattati",
+   "status": "headword-hit",
+   "headword_ids": [
+    61869,
+    85782
+   ],
+   "grammar": [
+    [
+     "saṃvattati",
+     "verb",
+     "pr 3rd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+   }
+  },
+  {
+   "form": "saṅkampi",
+   "lookup_key": "saṅkampi",
+   "status": "headword-hit",
+   "headword_ids": [
+    56617
+   ],
+   "grammar": [
+    [
+     "saṅkampi",
+     "verb",
+     "aor 3rd sg"
+    ],
+    [
+     "saṅkampi",
+     "verb",
+     "aor 2nd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayañca dasasahassilokadhātu saṅkampi sampakampi sampavedhi, appamāṇo ca uḷāro obhāso loke pāturahosi atikkamma devānaṁ devānubhāvanti."
+   }
+  },
+  {
+   "form": "saṅkhittena",
+   "lookup_key": "saṅkhittena",
+   "status": "headword-hit",
+   "headword_ids": [
+    56829,
+    56830,
+    56832
+   ],
+   "grammar": [
+    [
+     "saṅkhitta",
+     "pp",
+     "masc instr sg"
+    ],
+    [
+     "saṅkhitta",
+     "pp",
+     "nt instr sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—saṅkhittena pañcupādānakkhandhā dukkhā."
+   }
+  },
+  {
+   "form": "sevitabbā",
+   "lookup_key": "sevitabbā",
+   "status": "headword-hit",
+   "headword_ids": [
+    65066,
+    65067,
+    65068,
+    83037
+   ],
+   "grammar": [
+    [
+     "sevitabba",
+     "ptp",
+     "masc nom pl"
+    ],
+    [
+     "sevitabba",
+     "ptp",
+     "fem nom sg"
+    ],
+    [
+     "sevitabba",
+     "ptp",
+     "fem nom pl"
+    ],
+    [
+     "sevitabba",
+     "ptp",
+     "nt nom pl"
+    ],
+    [
+     "sevitabba",
+     "ptp",
+     "fem acc pl"
+    ],
+    [
+     "sevitabba",
+     "ptp",
+     "masc abl sg"
+    ],
+    [
+     "sevitabba",
+     "ptp",
+     "nt abl sg"
+    ],
+    [
+     "sevitabba",
+     "ptp",
+     "masc voc sg"
+    ],
+    [
+     "sevitabba",
+     "ptp",
+     "masc voc pl"
+    ],
+    [
+     "sevitabba",
+     "ptp",
+     "fem voc pl"
+    ],
+    [
+     "sevitabba",
+     "ptp",
+     "nt voc sg"
+    ],
+    [
+     "sevitabba",
+     "noun",
+     "nt nom pl"
+    ],
+    [
+     "sevitabba",
+     "noun",
+     "nt instr sg"
+    ],
+    [
+     "sevitabba",
+     "noun",
+     "nt abl sg"
+    ],
+    [
+     "sevitabba",
+     "noun",
+     "nt voc sg"
+    ],
+    [
+     "sevitabba",
+     "noun",
+     "nt voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“Dveme, bhikkhave, antā pabbajitena na sevitabbā."
+   }
+  },
+  {
+   "form": "seyyathidaṁ",
+   "lookup_key": "seyyathidaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    64954
+   ],
+   "grammar": [],
+   "splits": [
+    "se + yathā + idaṃ"
+   ],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṁ"
+   }
+  },
+  {
+   "form": "sutvā",
+   "lookup_key": "sutvā",
+   "status": "headword-hit",
+   "headword_ids": [
+    63862
+   ],
+   "grammar": [],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Bhummānaṁ devānaṁ saddaṁ sutvā cātumahārājikā devā saddamanussāvesuṁ:"
+   }
+  },
+  {
+   "form": "suvisuddhaṁ",
+   "lookup_key": "suvisuddhaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    64624
+   ],
+   "grammar": [
+    [
+     "suvisuddha",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "suvisuddha",
+     "adj",
+     "masc acc sg"
+    ],
+    [
+     "suvisuddha",
+     "adj",
+     "fem acc sg"
+    ],
+    [
+     "suvisuddha",
+     "adj",
+     "nt acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "sā",
+   "lookup_key": "sā",
+   "status": "headword-hit",
+   "headword_ids": [
+    29188,
+    56233,
+    56234,
+    56236,
+    56237,
+    62028
+   ],
+   "grammar": [
+    [
+     "ta",
+     "pron",
+     "fem nom sg"
+    ],
+    [
+     "sa",
+     "letter",
+     "masc nom pl"
+    ],
+    [
+     "sa",
+     "letter",
+     "masc instr sg"
+    ],
+    [
+     "sa",
+     "letter",
+     "masc abl sg"
+    ],
+    [
+     "sa",
+     "letter",
+     "masc voc sg"
+    ],
+    [
+     "sa",
+     "letter",
+     "masc voc pl"
+    ],
+    [
+     "sa",
+     "pron",
+     "fem nom sg"
+    ],
+    [
+     "sa",
+     "pron",
+     "fem nom pl"
+    ],
+    [
+     "sa",
+     "pron",
+     "fem acc pl"
+    ],
+    [
+     "sa",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "sa",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "sa",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "sa",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "sa",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "sa",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "sa",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "sa",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "sa",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "sa",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "sa",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "sa",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "sa",
+     "adj",
+     "nt voc sg"
+    ],
+    [
+     "sa",
+     "noun",
+     "masc nom sg"
+    ],
+    [
+     "sa",
+     "noun",
+     "masc voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Katamā ca sā, bhikkhave, majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati?"
+   }
+  },
+  {
+   "form": "tampi",
+   "lookup_key": "tampi",
+   "status": "headword-hit",
+   "headword_ids": [
+    29188,
+    29189,
+    30039,
+    30215,
+    30216,
+    30217,
+    31017,
+    31383
+   ],
+   "grammar": [],
+   "splits": [
+    "taṃ + api"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—saṅkhittena pañcupādānakkhandhā dukkhā."
+   }
+  },
+  {
+   "form": "tassāyeva",
+   "lookup_key": "tassāyeva",
+   "status": "headword-hit",
+   "headword_ids": [
+    29188,
+    30177,
+    30178,
+    30183
+   ],
+   "grammar": [],
+   "splits": [
+    "tassā + eva"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "yo tassāyeva taṇhāya asesavirāganirodho cāgo paṭinissaggo mutti anālayo."
+   }
+  },
+  {
+   "form": "tathāgatena",
+   "lookup_key": "tathāgatena",
+   "status": "headword-hit",
+   "headword_ids": [
+    29667
+   ],
+   "grammar": [
+    [
+     "tathāgata",
+     "noun",
+     "masc instr sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+   }
+  },
+  {
+   "form": "Tatra",
+   "lookup_key": "tatra",
+   "status": "headword-hit",
+   "headword_ids": [
+    29605,
+    29606
+   ],
+   "grammar": [],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Tatra kho bhagavā pañcavaggiye bhikkhū āmantesi:"
+   }
+  },
+  {
+   "form": "tatratatrābhinandinī",
+   "lookup_key": "tatratatrābhinandinī",
+   "status": "headword-hit",
+   "headword_ids": [
+    29614
+   ],
+   "grammar": [
+    [
+     "tatratatrābhinandī",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "tatratatrābhinandī",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "tatratatrābhinandī",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "tatratatrābhinandī",
+     "adj",
+     "fem voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "yāyaṁ taṇhā ponobbhavikā nandirāgasahagatā tatratatrābhinandinī, seyyathidaṁ"
+   }
+  },
+  {
+   "form": "Taṁ",
+   "lookup_key": "taṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    29188,
+    29189,
+    30215,
+    30216,
+    30217,
+    31017,
+    31383
+   ],
+   "grammar": [
+    [
+     "ta",
+     "pron",
+     "nt nom sg"
+    ],
+    [
+     "ta",
+     "pron",
+     "masc acc sg"
+    ],
+    [
+     "ta",
+     "pron",
+     "fem acc sg"
+    ],
+    [
+     "ta",
+     "pron",
+     "nt acc sg"
+    ],
+    [
+     "ta",
+     "letter",
+     "masc acc sg"
+    ],
+    [
+     "tumha",
+     "pron",
+     "2nd acc sg"
+    ],
+    [
+     "tvaṃ",
+     "pron",
+     "2nd acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 9,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Taṁ kho panidaṁ dukkhaṁ ariyasaccaṁ pariññeyyan’ti me, bhikkhave, pubbe …pe… udapādi."
+   }
+  },
+  {
+   "form": "taṇhā",
+   "lookup_key": "taṇhā",
+   "status": "headword-hit",
+   "headword_ids": [
+    29333,
+    29346,
+    29347,
+    29348,
+    29349
+   ],
+   "grammar": [
+    [
+     "taṇha",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "nt voc sg"
+    ],
+    [
+     "taṇhā",
+     "noun",
+     "fem nom sg"
+    ],
+    [
+     "taṇhā",
+     "noun",
+     "fem nom pl"
+    ],
+    [
+     "taṇhā",
+     "noun",
+     "fem acc pl"
+    ],
+    [
+     "taṇhā",
+     "noun",
+     "fem instr sg"
+    ],
+    [
+     "taṇhā",
+     "noun",
+     "fem voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "yāyaṁ taṇhā ponobbhavikā nandirāgasahagatā tatratatrābhinandinī, seyyathidaṁ"
+   }
+  },
+  {
+   "form": "taṇhāya",
+   "lookup_key": "taṇhāya",
+   "status": "headword-hit",
+   "headword_ids": [
+    29333,
+    29346,
+    29347,
+    29348,
+    29349,
+    29388
+   ],
+   "grammar": [
+    [
+     "taṇha",
+     "adj",
+     "fem instr sg"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "masc dat sg"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "fem dat sg"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "nt dat sg"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "fem abl sg"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "fem gen sg"
+    ],
+    [
+     "taṇha",
+     "adj",
+     "fem loc sg"
+    ],
+    [
+     "taṇhā",
+     "noun",
+     "fem instr sg"
+    ],
+    [
+     "taṇhā",
+     "noun",
+     "fem dat sg"
+    ],
+    [
+     "taṇhā",
+     "noun",
+     "fem abl sg"
+    ],
+    [
+     "taṇhā",
+     "noun",
+     "fem gen sg"
+    ],
+    [
+     "taṇhā",
+     "noun",
+     "fem loc sg"
+    ],
+    [
+     "taṇhāyati",
+     "verb",
+     "imp 2nd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "yo tassāyeva taṇhāya asesavirāganirodho cāgo paṭinissaggo mutti anālayo."
+   }
+  },
+  {
+   "form": "tena",
+   "lookup_key": "tena",
+   "status": "headword-hit",
+   "headword_ids": [
+    29188,
+    29189,
+    31216,
+    31217,
+    31218
+   ],
+   "grammar": [
+    [
+     "ta",
+     "pron",
+     "masc instr sg"
+    ],
+    [
+     "ta",
+     "pron",
+     "nt instr sg"
+    ],
+    [
+     "ta",
+     "letter",
+     "masc instr sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Itiha tena khaṇena tena layena tena muhuttena yāva brahmalokā saddo abbhuggacchi."
+   }
+  },
+  {
+   "form": "ti",
+   "lookup_key": "ti",
+   "status": "headword-hit",
+   "headword_ids": [
+    30430,
+    30431,
+    30432
+   ],
+   "grammar": [
+    [
+     "ti",
+     "ve",
+     "masc nom sg"
+    ],
+    [
+     "ti",
+     "ve",
+     "masc voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 5,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘akuppā me vimutti, ayamantimā jāti, natthi dāni punabbhavo’”ti."
+   }
+  },
+  {
+   "form": "tiparivaṭṭaṁ",
+   "lookup_key": "tiparivaṭṭaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    30661
+   ],
+   "grammar": [
+    [
+     "tiparivaṭṭa",
+     "noun",
+     "masc acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "tusitā",
+   "lookup_key": "tusitā",
+   "status": "headword-hit",
+   "headword_ids": [
+    31086,
+    31087,
+    31088,
+    31091
+   ],
+   "grammar": [
+    [
+     "tusita",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "tusita",
+     "noun",
+     "masc instr sg"
+    ],
+    [
+     "tusita",
+     "noun",
+     "masc abl sg"
+    ],
+    [
+     "tusita",
+     "noun",
+     "masc voc sg"
+    ],
+    [
+     "tusita",
+     "noun",
+     "masc voc pl"
+    ],
+    [
+     "tusita",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "tusita",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "tusita",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "tusita",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "tusita",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "tusita",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "tusita",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "tusita",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "tusita",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "tusita",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "tusita",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "tusita",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "tusita",
+     "adj",
+     "nt voc sg"
+    ],
+    [
+     "tusitā",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "tusitā",
+     "noun",
+     "masc voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "tusitā devā …pe…"
+   }
+  },
+  {
+   "form": "tveva",
+   "lookup_key": "tveva",
+   "status": "headword-hit",
+   "headword_ids": [
+    13466,
+    30945,
+    30946,
+    31388,
+    31389,
+    31390,
+    83181
+   ],
+   "grammar": [],
+   "splits": [
+    "iti + eva",
+    "tu + eva"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Iti hidaṁ āyasmato koṇḍaññassa “aññāsikoṇḍañño” tveva nāmaṁ ahosīti."
+   }
+  },
+  {
+   "form": "tāvatiṁsā",
+   "lookup_key": "tāvatiṃsā",
+   "status": "headword-hit",
+   "headword_ids": [
+    30386,
+    30387
+   ],
+   "grammar": [
+    [
+     "tāvatiṃsa",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "tāvatiṃsa",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "tāvatiṃsa",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "tāvatiṃsa",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "tāvatiṃsa",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "tāvatiṃsa",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "tāvatiṃsa",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "tāvatiṃsa",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "tāvatiṃsa",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "tāvatiṃsa",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "tāvatiṃsa",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "tāvatiṃsa",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "tāvatiṃsa",
+     "adj",
+     "nt voc sg"
+    ],
+    [
+     "tāvatiṃsa",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "tāvatiṃsa",
+     "noun",
+     "masc instr sg"
+    ],
+    [
+     "tāvatiṃsa",
+     "noun",
+     "masc abl sg"
+    ],
+    [
+     "tāvatiṃsa",
+     "noun",
+     "masc voc sg"
+    ],
+    [
+     "tāvatiṃsa",
+     "noun",
+     "masc voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Cātumahārājikānaṁ devānaṁ saddaṁ sutvā tāvatiṁsā devā …pe…"
+   }
+  },
+  {
+   "form": "tāvāhaṁ",
+   "lookup_key": "tāvāhaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    30404
+   ],
+   "grammar": [],
+   "splits": [
+    "tāva + ahaṃ"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "ubho",
+   "lookup_key": "ubho",
+   "status": "headword-hit",
+   "headword_ids": [
+    16814,
+    16872
+   ],
+   "grammar": [
+    [
+     "ubha",
+     "pron",
+     "dual nom sg"
+    ],
+    [
+     "ubha",
+     "pron",
+     "dual acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+   }
+  },
+  {
+   "form": "udapādi",
+   "lookup_key": "udapādi",
+   "status": "headword-hit",
+   "headword_ids": [
+    14954,
+    14955
+   ],
+   "grammar": [
+    [
+     "udapādi",
+     "verb",
+     "aor 3rd sg"
+    ],
+    [
+     "udapādi",
+     "verb",
+     "aor 2nd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 46,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Idaṁ dukkhaṁ ariyasaccan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+   }
+  },
+  {
+   "form": "udānaṁ",
+   "lookup_key": "udānaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    14831,
+    15005,
+    15006,
+    83088
+   ],
+   "grammar": [
+    [
+     "uda",
+     "noun",
+     "nt dat pl"
+    ],
+    [
+     "uda",
+     "noun",
+     "nt gen pl"
+    ],
+    [
+     "udāna",
+     "noun",
+     "masc acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Atha kho bhagavā imaṁ udānaṁ udānesi:"
+   }
+  },
+  {
+   "form": "udānesi",
+   "lookup_key": "udānesi",
+   "status": "headword-hit",
+   "headword_ids": [
+    15013,
+    15014
+   ],
+   "grammar": [
+    [
+     "udāneti",
+     "verb",
+     "pr 2nd sg"
+    ],
+    [
+     "udānesi",
+     "verb",
+     "aor 3rd sg"
+    ],
+    [
+     "udānesi",
+     "verb",
+     "aor 2nd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Atha kho bhagavā imaṁ udānaṁ udānesi:"
+   }
+  },
+  {
+   "form": "upasamāya",
+   "lookup_key": "upasamāya",
+   "status": "headword-hit",
+   "headword_ids": [
+    16108,
+    75103,
+    77287
+   ],
+   "grammar": [
+    [
+     "upasama",
+     "noun",
+     "masc dat sg"
+    ],
+    [
+     "upasamā",
+     "noun",
+     "fem instr sg"
+    ],
+    [
+     "upasamā",
+     "noun",
+     "fem dat sg"
+    ],
+    [
+     "upasamā",
+     "noun",
+     "fem abl sg"
+    ],
+    [
+     "upasamā",
+     "noun",
+     "fem gen sg"
+    ],
+    [
+     "upasamā",
+     "noun",
+     "fem loc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+   }
+  },
+  {
+   "form": "uḷāro",
+   "lookup_key": "uḷāro",
+   "status": "headword-hit",
+   "headword_ids": [
+    17248,
+    17249
+   ],
+   "grammar": [
+    [
+     "uḷāra",
+     "adj",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ayañca dasasahassilokadhātu saṅkampi sampakampi sampavedhi, appamāṇo ca uḷāro obhāso loke pāturahosi atikkamma devānaṁ devānubhāvanti."
+   }
+  },
+  {
+   "form": "vata",
+   "lookup_key": "vata",
+   "status": "headword-hit",
+   "headword_ids": [
+    65966,
+    65967,
+    65968,
+    65969
+   ],
+   "grammar": [
+    [
+     "vata",
+     "noun",
+     "nt voc sg"
+    ],
+    [
+     "vata",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "vata",
+     "adj",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“aññāsi vata bho, koṇḍañño, aññāsi vata bho, koṇḍañño”ti."
+   }
+  },
+  {
+   "form": "veyyākaraṇasmiṁ",
+   "lookup_key": "veyyākaraṇasmiṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    70409,
+    70410,
+    70411,
+    70412,
+    70413
+   ],
+   "grammar": [
+    [
+     "veyyākaraṇa",
+     "noun",
+     "nt loc sg"
+    ],
+    [
+     "veyyākaraṇa",
+     "noun",
+     "masc loc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Imasmiñca pana veyyākaraṇasmiṁ bhaññamāne āyasmato koṇḍaññassa virajaṁ vītamalaṁ dhammacakkhuṁ udapādi:"
+   }
+  },
+  {
+   "form": "vibhavataṇhā",
+   "lookup_key": "vibhavataṇhā",
+   "status": "headword-hit",
+   "headword_ids": [
+    68605
+   ],
+   "grammar": [
+    [
+     "vibhavataṇhā",
+     "noun",
+     "fem nom sg"
+    ],
+    [
+     "vibhavataṇhā",
+     "noun",
+     "fem nom pl"
+    ],
+    [
+     "vibhavataṇhā",
+     "noun",
+     "fem acc pl"
+    ],
+    [
+     "vibhavataṇhā",
+     "noun",
+     "fem instr sg"
+    ],
+    [
+     "vibhavataṇhā",
+     "noun",
+     "fem voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "kāmataṇhā, bhavataṇhā, vibhavataṇhā."
+   }
+  },
+  {
+   "form": "viharati",
+   "lookup_key": "viharati",
+   "status": "headword-hit",
+   "headword_ids": [
+    69661,
+    69662
+   ],
+   "grammar": [
+    [
+     "viharati",
+     "verb",
+     "pr 3rd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ekaṁ samayaṁ bhagavā bārāṇasiyaṁ viharati isipatane migadāye."
+   }
+  },
+  {
+   "form": "vijjā",
+   "lookup_key": "vijjā",
+   "status": "headword-hit",
+   "headword_ids": [
+    67618,
+    67624,
+    67625,
+    67626,
+    67650
+   ],
+   "grammar": [
+    [
+     "vijjanta",
+     "prp",
+     "masc voc sg"
+    ],
+    [
+     "vijjanta",
+     "prp",
+     "nt voc sg"
+    ],
+    [
+     "vijjā",
+     "noun",
+     "fem nom sg"
+    ],
+    [
+     "vijjā",
+     "noun",
+     "fem nom pl"
+    ],
+    [
+     "vijjā",
+     "noun",
+     "fem acc pl"
+    ],
+    [
+     "vijjā",
+     "noun",
+     "fem instr sg"
+    ],
+    [
+     "vijjā",
+     "noun",
+     "fem voc pl"
+    ],
+    [
+     "vijji",
+     "verb",
+     "reflx aor 3rd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 8,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Idaṁ dukkhaṁ ariyasaccan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+   }
+  },
+  {
+   "form": "vimutti",
+   "lookup_key": "vimutti",
+   "status": "headword-hit",
+   "headword_ids": [
+    68723,
+    68753
+   ],
+   "grammar": [
+    [
+     "vimutti",
+     "noun",
+     "fem nom sg"
+    ],
+    [
+     "vimutti",
+     "noun",
+     "fem voc sg"
+    ],
+    [
+     "vimuttī",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "vimuttī",
+     "adj",
+     "nt acc sg"
+    ],
+    [
+     "vimuttī",
+     "adj",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘akuppā me vimutti, ayamantimā jāti, natthi dāni punabbhavo’”ti."
+   }
+  },
+  {
+   "form": "vippayogo",
+   "lookup_key": "vippayogo",
+   "status": "headword-hit",
+   "headword_ids": [
+    68481
+   ],
+   "grammar": [
+    [
+     "vippayoga",
+     "noun",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—saṅkhittena pañcupādānakkhandhā dukkhā."
+   }
+  },
+  {
+   "form": "virajaṁ",
+   "lookup_key": "virajaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    68817
+   ],
+   "grammar": [
+    [
+     "viraja",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "viraja",
+     "adj",
+     "masc acc sg"
+    ],
+    [
+     "viraja",
+     "adj",
+     "fem acc sg"
+    ],
+    [
+     "viraja",
+     "adj",
+     "nt acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Imasmiñca pana veyyākaraṇasmiṁ bhaññamāne āyasmato koṇḍaññassa virajaṁ vītamalaṁ dhammacakkhuṁ udapādi:"
+   }
+  },
+  {
+   "form": "vā",
+   "lookup_key": "vā",
+   "status": "headword-hit",
+   "headword_ids": [
+    65506,
+    66665,
+    66666,
+    66667,
+    78006
+   ],
+   "grammar": [
+    [
+     "va",
+     "letter",
+     "masc nom pl"
+    ],
+    [
+     "va",
+     "letter",
+     "masc instr sg"
+    ],
+    [
+     "va",
+     "letter",
+     "masc abl sg"
+    ],
+    [
+     "va",
+     "letter",
+     "masc voc sg"
+    ],
+    [
+     "va",
+     "letter",
+     "masc voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 12,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+   }
+  },
+  {
+   "form": "vītamalaṁ",
+   "lookup_key": "vītamalaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    69810
+   ],
+   "grammar": [
+    [
+     "vītamala",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "vītamala",
+     "adj",
+     "masc acc sg"
+    ],
+    [
+     "vītamala",
+     "adj",
+     "fem acc sg"
+    ],
+    [
+     "vītamala",
+     "adj",
+     "nt acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Imasmiñca pana veyyākaraṇasmiṁ bhaññamāne āyasmato koṇḍaññassa virajaṁ vītamalaṁ dhammacakkhuṁ udapādi:"
+   }
+  },
+  {
+   "form": "yampicchaṁ",
+   "lookup_key": "yampicchaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    53802
+   ],
+   "grammar": [],
+   "splits": [
+    "yaṃ + api + icchaṃ"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—saṅkhittena pañcupādānakkhandhā dukkhā."
+   }
+  },
+  {
+   "form": "yathābhūtaṁ",
+   "lookup_key": "yathābhūtaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    53653,
+    53661
+   ],
+   "grammar": [
+    [
+     "yathābhūta",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "yathābhūta",
+     "adj",
+     "masc acc sg"
+    ],
+    [
+     "yathābhūta",
+     "adj",
+     "fem acc sg"
+    ],
+    [
+     "yathābhūta",
+     "adj",
+     "nt acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "Yato",
+   "lookup_key": "yato",
+   "status": "headword-hit",
+   "headword_ids": [
+    53444,
+    53445,
+    53446,
+    53447,
+    53523,
+    53528,
+    53535,
+    53536,
+    53537
+   ],
+   "grammar": [
+    [
+     "ya",
+     "letter",
+     "masc abl sg"
+    ],
+    [
+     "ya",
+     "letter",
+     "masc abl pl"
+    ],
+    [
+     "ya",
+     "pron",
+     "masc abl sg"
+    ],
+    [
+     "ya",
+     "cs",
+     "masc abl sg"
+    ],
+    [
+     "ya",
+     "cs",
+     "masc abl pl"
+    ],
+    [
+     "yata",
+     "pp",
+     "masc nom sg"
+    ],
+    [
+     "yati",
+     "verb",
+     "aor 2nd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yato ca kho me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ suvisuddhaṁ ahosi, athāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "yaṁ",
+   "lookup_key": "yaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    53444,
+    53445,
+    53446,
+    53447,
+    53872,
+    53873,
+    53874
+   ],
+   "grammar": [
+    [
+     "ya",
+     "letter",
+     "masc acc sg"
+    ],
+    [
+     "ya",
+     "pron",
+     "nt nom sg"
+    ],
+    [
+     "ya",
+     "pron",
+     "masc acc sg"
+    ],
+    [
+     "ya",
+     "pron",
+     "fem acc sg"
+    ],
+    [
+     "ya",
+     "pron",
+     "nt acc sg"
+    ],
+    [
+     "ya",
+     "cs",
+     "masc acc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "“yaṁ kiñci samudayadhammaṁ sabbaṁ taṁ nirodhadhamman”ti."
+   }
+  },
+  {
+   "form": "Yo",
+   "lookup_key": "yo",
+   "status": "headword-hit",
+   "headword_ids": [
+    53444,
+    53445,
+    53446,
+    53447,
+    54208
+   ],
+   "grammar": [
+    [
+     "ya",
+     "letter",
+     "masc nom sg"
+    ],
+    [
+     "ya",
+     "pron",
+     "masc nom sg"
+    ],
+    [
+     "ya",
+     "cs",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yo cāyaṁ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasaṁhito, yo cāyaṁ attakilamathānuyogo dukkho anariyo anatthasaṁhito."
+   }
+  },
+  {
+   "form": "yāmā",
+   "lookup_key": "yāmā",
+   "status": "headword-hit",
+   "headword_ids": [
+    53995,
+    53996,
+    53997,
+    53998,
+    53999,
+    54002,
+    88908
+   ],
+   "grammar": [
+    [
+     "yāma",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "yāma",
+     "noun",
+     "masc instr sg"
+    ],
+    [
+     "yāma",
+     "noun",
+     "masc abl sg"
+    ],
+    [
+     "yāma",
+     "noun",
+     "masc voc sg"
+    ],
+    [
+     "yāma",
+     "noun",
+     "masc voc pl"
+    ],
+    [
+     "yāma",
+     "adj",
+     "masc nom pl"
+    ],
+    [
+     "yāma",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "yāma",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "yāma",
+     "adj",
+     "nt nom pl"
+    ],
+    [
+     "yāma",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "yāma",
+     "adj",
+     "masc instr sg"
+    ],
+    [
+     "yāma",
+     "adj",
+     "nt instr sg"
+    ],
+    [
+     "yāma",
+     "adj",
+     "masc abl sg"
+    ],
+    [
+     "yāma",
+     "adj",
+     "nt abl sg"
+    ],
+    [
+     "yāma",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "yāma",
+     "adj",
+     "masc voc pl"
+    ],
+    [
+     "yāma",
+     "adj",
+     "fem voc pl"
+    ],
+    [
+     "yāma",
+     "adj",
+     "nt voc sg"
+    ],
+    [
+     "yāmā",
+     "noun",
+     "masc nom pl"
+    ],
+    [
+     "yāmā",
+     "noun",
+     "masc voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "yāmā devā …pe…"
+   }
+  },
+  {
+   "form": "yāva",
+   "lookup_key": "yāva",
+   "status": "headword-hit",
+   "headword_ids": [
+    54013,
+    54014,
+    54047
+   ],
+   "grammar": [
+    [
+     "yāvant",
+     "adj",
+     "masc voc sg"
+    ],
+    [
+     "yāvant",
+     "adj",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Itiha tena khaṇena tena layena tena muhuttena yāva brahmalokā saddo abbhuggacchi."
+   }
+  },
+  {
+   "form": "Yāvakīvañca",
+   "lookup_key": "yāvakīvañca",
+   "status": "headword-hit",
+   "headword_ids": [
+    54017,
+    54018
+   ],
+   "grammar": [],
+   "splits": [
+    "yāva + kīvaṃ + ca",
+    "yāvakīvaṃ + ca"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "yāyaṁ",
+   "lookup_key": "yāyaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    53444,
+    54006,
+    54007,
+    54008,
+    88258
+   ],
+   "grammar": [
+    [
+     "ya",
+     "pron",
+     "fem loc sg"
+    ],
+    [
+     "yāyanta",
+     "prp",
+     "masc nom sg"
+    ],
+    [
+     "yāyanta",
+     "prp",
+     "nt nom sg"
+    ],
+    [
+     "yāyanta",
+     "prp",
+     "masc voc sg"
+    ],
+    [
+     "yāyanta",
+     "prp",
+     "nt voc sg"
+    ],
+    [
+     "yāyi",
+     "verb",
+     "reflx aor 1st sg"
+    ]
+   ],
+   "splits": [
+    "yā + ayaṃ"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "yāyaṁ taṇhā ponobbhavikā nandirāgasahagatā tatratatrābhinandinī, seyyathidaṁ"
+   }
+  },
+  {
+   "form": "ñāṇadassanaṁ",
+   "lookup_key": "ñāṇadassanaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    28861
+   ],
+   "grammar": [
+    [
+     "ñāṇadassana",
+     "noun",
+     "nt nom sg"
+    ],
+    [
+     "ñāṇadassana",
+     "noun",
+     "nt acc sg"
+    ],
+    [
+     "ñāṇadassana",
+     "noun",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+   }
+  },
+  {
+   "form": "ñāṇakaraṇī",
+   "lookup_key": "ñāṇakaraṇī",
+   "status": "headword-hit",
+   "headword_ids": [
+    28855,
+    28856
+   ],
+   "grammar": [
+    [
+     "ñāṇakaraṇa",
+     "adj",
+     "fem nom sg"
+    ],
+    [
+     "ñāṇakaraṇa",
+     "adj",
+     "fem nom pl"
+    ],
+    [
+     "ñāṇakaraṇa",
+     "adj",
+     "fem acc pl"
+    ],
+    [
+     "ñāṇakaraṇa",
+     "adj",
+     "fem voc sg"
+    ],
+    [
+     "ñāṇakaraṇa",
+     "adj",
+     "fem voc pl"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 3,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+   }
+  },
+  {
+   "form": "Ñāṇañca",
+   "lookup_key": "ñāṇañca",
+   "status": "headword-hit",
+   "headword_ids": [
+    28854,
+    74724
+   ],
+   "grammar": [],
+   "splits": [
+    "ñāṇaṃ + ca"
+   ],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Ñāṇañca pana me dassanaṁ udapādi:"
+   }
+  },
+  {
+   "form": "ñāṇaṁ",
+   "lookup_key": "ñāṇaṃ",
+   "status": "headword-hit",
+   "headword_ids": [
+    28854,
+    74724
+   ],
+   "grammar": [
+    [
+     "ñāṇa",
+     "adj",
+     "nt nom sg"
+    ],
+    [
+     "ñāṇa",
+     "adj",
+     "masc acc sg"
+    ],
+    [
+     "ñāṇa",
+     "adj",
+     "fem acc sg"
+    ],
+    [
+     "ñāṇa",
+     "adj",
+     "nt acc sg"
+    ],
+    [
+     "ñāṇa",
+     "noun",
+     "nt nom sg"
+    ],
+    [
+     "ñāṇa",
+     "noun",
+     "nt acc sg"
+    ],
+    [
+     "ñāṇa",
+     "noun",
+     "nt voc sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 8,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Idaṁ dukkhaṁ ariyasaccan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+   }
+  },
+  {
+   "form": "āloko",
+   "lookup_key": "āloko",
+   "status": "headword-hit",
+   "headword_ids": [
+    12698
+   ],
+   "grammar": [
+    [
+     "āloka",
+     "noun",
+     "masc nom sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 8,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "‘Idaṁ dukkhaṁ ariyasaccan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+   }
+  },
+  {
+   "form": "āmantesi",
+   "lookup_key": "āmantesi",
+   "status": "headword-hit",
+   "headword_ids": [
+    12084,
+    12086
+   ],
+   "grammar": [
+    [
+     "āmanteti",
+     "verb",
+     "pr 2nd sg"
+    ],
+    [
+     "āmantesi",
+     "verb",
+     "aor 3rd sg"
+    ],
+    [
+     "āmantesi",
+     "verb",
+     "aor 2nd sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 1,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Tatra kho bhagavā pañcavaggiye bhikkhū āmantesi:"
+   }
+  },
+  {
+   "form": "āyasmato",
+   "lookup_key": "āyasmato",
+   "status": "headword-hit",
+   "headword_ids": [
+    12241,
+    12242
+   ],
+   "grammar": [
+    [
+     "āyasmant",
+     "noun",
+     "masc dat sg"
+    ],
+    [
+     "āyasmant",
+     "noun",
+     "masc abl sg"
+    ],
+    [
+     "āyasmant",
+     "noun",
+     "masc gen sg"
+    ],
+    [
+     "āyasmant",
+     "adj",
+     "masc dat sg"
+    ],
+    [
+     "āyasmant",
+     "adj",
+     "nt dat sg"
+    ],
+    [
+     "āyasmant",
+     "adj",
+     "masc gen sg"
+    ],
+    [
+     "āyasmant",
+     "adj",
+     "nt gen sg"
+    ]
+   ],
+   "splits": [],
+   "occurrences": 2,
+   "first_seen": {
+    "sutta": "SN 56.11",
+    "file": "sn56.md",
+    "section": "SN 56.11: Dhammacakkappavattanasutta — *Rolling Forth the Wheel of Dhamma*",
+    "pali_line": "Imasmiñca pana veyyākaraṇasmiṁ bhaññamāne āyasmato koṇḍaññassa virajaṁ vītamalaṁ dhammacakkhuṁ udapādi:"
+   }
+  }
+ ]
+}

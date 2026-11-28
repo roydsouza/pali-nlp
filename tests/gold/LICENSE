@@ -1,0 +1,27 @@
+Licence notice for tests/gold
+==============================
+
+**Fixture data** (the DPD lookup rows extracted and arranged in
+`mn10.fixtures.json`, `mn118.fixtures.json` and `sn56.11.fixtures.json`) is
+licensed under **CC BY-NC-SA 4.0**:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Attribution: the fixture data is derived from the **Digital Pāḷi Dictionary
+(DPD) by Bodhirasa Bhikkhu**, release **v0.4.20261026**
+(https://digitalpalidictionary.github.io/), CC BY-NC-SA 4.0. The rows have been
+extracted and arranged here — changes were made — and this arrangement is not
+independent gold. ShareAlike applies: any redistribution of this fixture data
+carries the same licence.
+
+The **Pāli lines** in the fixtures are from the SuttaCentral/Bilara mūla layer
+(root texts, `published` branch), CC0:
+https://github.com/suttacentral/bilara-data — credit SuttaCentral and Bhikkhu
+Sujato when these fixtures are used.
+
+**The Python scripts** in this directory (`pali_fixtures.py`,
+`score_baseline.py`) are **not covered by this notice**; they follow the
+repository's licensing.
+
+`MANIFEST.json` and the Markdown files in this directory are documentation of
+the above and follow the same split: the DPD-derived fields in the manifest
+inherit the CC BY-NC-SA 4.0 terms stated here.

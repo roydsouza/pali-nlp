@@ -1,0 +1,56 @@
+{
+ "type": "pali-nlp B3 scoring (baseline vs contract, DPD release v0.4.20261026)",
+ "generated": "2026-11-27",
+ "suttas": {
+  "MN 10": {
+   "counts": {
+    "records_with_splits": 61,
+    "contract_keeps_first": 61,
+    "records_with_multiple_splits": 10
+   },
+   "details": []
+  },
+  "MN 118": {
+   "counts": {
+    "records_with_splits": 27,
+    "contract_keeps_first": 27,
+    "records_with_multiple_splits": 7
+   },
+   "details": []
+  },
+  "SN 56.11": {
+   "counts": {
+    "records_with_splits": 38,
+    "contract_keeps_first": 38,
+    "records_with_multiple_splits": 6
+   },
+   "details": []
+  }
+ },
+ "miss_variants_n_to_mm": [
+  {
+   "sutta": "MN 10",
+   "form": "vuttan",
+   "variant": "vuttaṃ",
+   "resolves": true
+  },
+  {
+   "sutta": "MN 118",
+   "form": "āgamessāmī",
+   "variant": null,
+   "resolves": false
+  },
+  {
+   "sutta": "SN 56.11",
+   "form": "lokasmin",
+   "variant": "lokasmiṃ",
+   "resolves": true
+  },
+  {
+   "sutta": "SN 56.11",
+   "form": "nirodhadhamman",
+   "variant": "nirodhadhammaṃ",
+   "resolves": true
+  }
+ ]
+}
